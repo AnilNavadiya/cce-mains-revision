@@ -12511,7 +12511,7 @@ graph TD
               markdownContent: '''
 ### 📌 નીતિશાસ્ત્ર અને માનવ સંવાદ (Ethics and Human Interface) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L1) & મોડ્યુલ EM 01
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART1_ETHICS_AND_HUMAN_INTERFACE_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART1_ETHICS_AND_HUMAN_INTERFACE_NOTES_GUJARATI.md`
 
 #### ૧. વ્યુત્પત્તિ અને વિભાવના
 * **Ethics:** ગ્રીક શબ્દ **Ethos** (રિવાજ, ચારિત્ર્ય, સ્વભાવ) પરથી ઊતરી આવ્યો છે.
@@ -12549,7 +12549,7 @@ graph TD
               markdownContent: '''
 ### 📌 નીતિશાસ્ત્ર અને માનવ સંવાદ Part-2 માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L2) & મોડ્યુલ EM 01
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART2_ETHICS_AND_HUMAN_INTERFACE_PART2_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART2_ETHICS_AND_HUMAN_INTERFACE_PART2_NOTES_GUJARATI.md`
 
 #### ૧. માનવીય ક્રિયાઓમાં નૈતિકતાના પરિણામો
 * **વ્યક્તિગત સ્તર:** આંતરિક શાંતિ, આત્મસન્માન, અંતરાત્માનો સંતોષ.
@@ -12581,7 +12581,7 @@ graph TD
               markdownContent: '''
 ### 📌 સિવિલ સેવાના મૂલ્યો (Civil Service Values) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L10)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART10_CIVIL_SERVICE_VALUES_FAMILY_SOCIETY_ACCOUNTABILITY_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART10_CIVIL_SERVICE_VALUES_FAMILY_SOCIETY_ACCOUNTABILITY_NOTES_GUJARATI.md`
 
 #### ૧. મેઇન્સ આન્સર રાઇટિંગ ફ્રેમવર્ક
 * **એબ્સ્ટ્રેક્ટ પ્રશ્નો:** "In Today's Times", "Mental Health Disorders" જેવા કીવર્ડ્સ પકડીને મુદ્દાસર મોડેલ આન્સર લખવો.
@@ -13021,7 +13021,7 @@ graph TD
               markdownContent: '''
 ### 📌 નાગરિક સેવાઓ માટે મનોવલણ (Attitude - Part 1) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L3)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART3_ATTITUDE_PART1_CAB_MODEL_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART3_ATTITUDE_PART1_CAB_MODEL_NOTES_GUJARATI.md`
 
 #### ૧. અંગત વિ. જાહેર જીવનમાં નૈતિકતા
 * **અલિપ્તતા શા માટે?:** સગાવાદ (Nepotism) અટકાવવા, હિતોનો સંઘર્ષ (Conflict of Interest) ટાળવા અને વસ્તુનિષ્ઠતા જાળવવા.
@@ -13051,7 +13051,7 @@ graph TD
               markdownContent: '''
 ### 📌 નાગરિક સેવાઓ માટે મનોવલણ (Attitude - Part 2) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L4)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART4_ATTITUDE_PART2_FORMATION_PERSUASION_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART4_ATTITUDE_PART2_FORMATION_PERSUASION_NOTES_GUJARATI.md`
 
 #### ૧. મનોવલણ ઘડતરના પરિબળો
 * **અર્જિત સ્વરૂપ:** જન્મજાત નથી; સામાજિકીકરણ (પરિવાર, શાળા, સમાજ) દ્વારા શીખાય છે.
@@ -13081,7 +13081,7 @@ graph TD
               markdownContent: '''
 ### 📌 માનવ મૂલ્યો અને સનદી સેવા મૂલ્યો (Human Values) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L9)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART9_HUMAN_VALUES_CIVIL_SERVICE_VALUES_APTITUDE_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART9_HUMAN_VALUES_CIVIL_SERVICE_VALUES_APTITUDE_NOTES_GUJARATI.md`
 
 #### ૧. યોગ્યતા (Aptitude) વિ. મનોવલણ (Attitude)
 * **Aptitude:** ચોક્કસ ક્ષેત્રનું કૌશલ્ય શીખવાની સુષુપ્ત ક્ષમતા (શારીરિક અને માનસિક - Out of the Box Thinking).
@@ -13663,7 +13663,7 @@ graph TD
               markdownContent: '''
 ### 📌 એથિક્સ PYQ સોલ્યુશન (Part 2) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L6)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART6_PYQ_SOLUTION_PART2_GOOD_LIFE_INTEGRITY_ANGER_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART6_PYQ_SOLUTION_PART2_GOOD_LIFE_INTEGRITY_ANGER_NOTES_GUJARATI.md`
 
 #### ૧. ઓપન-એન્ડેડ પ્રશ્નો & ફોડર પોઇન્ટ્સ
 * **અભિગમ:** સ્ટાન્ડર્ડ વ્યાખ્યાઓ કરતાં વ્યક્તિગત મૌલિક ચિંતન, અંગત નિરીક્ષણ અને વાસ્તવિક જીવનના દ્રષ્ટાંતો (Fodder Points) વધુ ગુણ અપાવે છે.
@@ -13697,7 +13697,7 @@ graph TD
               markdownContent: '''
 ### 📌 ભાવનાત્મક બુદ્ધિમત્તા (Emotional Intelligence - Part 1) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L7)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART7_EMOTIONAL_INTELLIGENCE_PART1_GOLEMAN_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART7_EMOTIONAL_INTELLIGENCE_PART1_GOLEMAN_NOTES_GUJARATI.md`
 
 #### ૧. IQ વિ. EQ (ભાવનાત્મક આંક)
 * **સૂત્ર:** "IQ gets you hired, but EQ gets you promoted."
@@ -13724,7 +13724,7 @@ graph TD
               markdownContent: '''
 ### 📌 ભાવનાત્મક બુદ્ધિમત્તા (Emotional Intelligence - Part 2) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L8)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART8_EMOTIONAL_INTELLIGENCE_PART2_DELAYED_GRATIFICATION_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART8_EMOTIONAL_INTELLIGENCE_PART2_DELAYED_GRATIFICATION_NOTES_GUJARATI.md`
 
 #### ૧. EI અને અભિગમ સંચાલન (Attitude Management)
 * **વાસ્તવિક અર્થ:** માત્ર લાગણી સમજવી નહીં, પણ અણધારી કટોકટી અને સંસાધનોની તંગી વચ્ચે સકારાત્મક અને સ્થિર પ્રતિભાવ આપવો.
@@ -14051,7 +14051,7 @@ graph TD
               markdownContent: '''
 ### 📌 એથિક્સ PYQ સોલ્યુશન (Part 1) માસ્ટર રિવિઝન
 * **સ્ત્રોત:** ભોરાણીયા સર (Bhoraniya\\'s Guidance - L5)
-* **સંપૂર્ણ નોટ્સ ફાઇલ:** `ethics_notes/ETHICS_PART5_PYQ_SOLUTION_PART1_ETHICS_ANSWER_WRITING_NOTES_GUJARATI.md`
+* **સંપૂર્ણ નોટ્સ ફાઇલ:** `notes/ethics_notes/ETHICS_PART5_PYQ_SOLUTION_PART1_ETHICS_ANSWER_WRITING_NOTES_GUJARATI.md`
 
 #### ૧. એથિક્સ મુખ્ય પરીક્ષા ઉત્તરલેખન અભિગમ
 * **માળખું:** પુસ્તકીય જવાબો કરતાં બહુ-પરિમાણીય એંગલ (બંધારણ, વહીવટ, સમાજ) અને સમકાલીન વાસ્તવિક કેસો વધુ ગુણ અપાવે છે.
@@ -32493,7 +32493,7 @@ Census 2011 અનુસાર ગુજરાતની ધર્મવાર �
 
 ## ૧. લેક્ચર-૨ ની રૂપરેખા અને સ્થાપત્ય વર્ગીકરણ
 
-- **ભાગ-૧ નો સંદર્ભ:** [ભાગ ૧](file:///Users/anilnavadiya/AnilNavadiya/AuraTech/Nexus/cce_mains_revision/gujarat_culture_notes/GUJARAT_CULTURE_01_SCULPTURE_ARCHITECTURE_PART1_NOTES_GUJARATI.md) માં ક્રમાંક **૧ થી ૧૩** સુધી મૌર્ય, ક્ષત્રપ, ગુપ્ત, મૈત્રક, સોલંકી, વાઘેલા અને આધુનિક હિન્દુ-બૌદ્ધ-જૈન સ્થાપત્યોનો અભ્યાસ કર્યો હતો.
+- **ભાગ-૧ નો સંદર્ભ:** [ભાગ ૧](file:///Users/anilnavadiya/AnilNavadiya/AuraTech/Nexus/cce_mains_revision/notes/gujarat_culture_notes/GUJARAT_CULTURE_01_SCULPTURE_ARCHITECTURE_PART1_NOTES_GUJARATI.md) માં ક્રમાંક **૧ થી ૧૩** સુધી મૌર્ય, ક્ષત્રપ, ગુપ્ત, મૈત્રક, સોલંકી, વાઘેલા અને આધુનિક હિન્દુ-બૌદ્ધ-જૈન સ્થાપત્યોનો અભ્યાસ કર્યો હતો.
 - **ભાગ-૨ (આ લેક્ચર):** ક્રમાંક **૧૪ થી ૨૩** સુધી વાઘેલા વંશ બાદ ગુજરાતમાં આવેલા **મુસ્લિમ (સલ્તનત & મુઘલ) શાસકો** દ્વારા બંધાયેલા અમૂલ્ય સ્થાપત્યોનો સમાવેશ થાય છે — **જેમાંથી મોટાભાગનાં (આ તમામ ૧૦ સ્થાપત્યો) અમદાવાદમાં આવેલા છે!** ઉપરાંત લેક્ચરના અંતમાં ગુજરાતમાં શિલ્પ-સ્થાપત્યનું નિર્માણ કરનાર **૭ મહાન આર્કિટેક્ટ્સ અને મૂર્તિકારો**નો પરિચય આપેલ છે.
 - **અલગ ડેડીકેટેડ લેક્ચર તરીકે આવનાર ટોપિક્સ (આ લેક્ચરમાં સામેલ નથી):** ગુફા સ્થાપત્ય (Caves), મહેલો (Palaces), કિલ્લાઓ (Forts), વાવ (Stepwells), તેમજ પ્રવાસન સ્થળો, તીર્થસ્થાનો અને મહોત્સવો (દા.ત. રણોત્સવ, પોળો ફોરેસ્ટ મહોત્સવ, પતંગ મહોત્સવ).
 

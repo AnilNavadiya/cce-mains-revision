@@ -1,0 +1,14 @@
+# 📚 તમામ વિષયવાર ગુજરાતી રિવિઝન નોટ્સ (All Subject-Wise Revision Notes)
+
+તમામ `૬` મુખ્ય વિષયોની ગુજરાતી રિવિઝન નોટ્સ સરળતાથી શોધી શકાય તે માટે એક જ **`notes/`** ડિરેક્ટરીમાં વિષયવાર સંગ્રહિત કરવામાં આવી છે:
+
+| ક્રમ | વિષય (Subject) | ડિરેક્ટરી (Directory) | ફાઇલોની સંખ્યા | મુખ્ય અનુક્રમણિકા (Subject Index) |
+|---|---|---|---|---|
+| **૧** | **ભારતીય રાજ્યવ્યવસ્થા અને બંધારણ** *(Polity - ૨૦ ગુણ)* | [`polity_notes/`](./polity_notes/) | **૪૦** નોટ્સ + `README.md` | [polity_notes/README.md](./polity_notes/README.md) |
+| **૨** | **જાહેર વહીવટ અને શાસન** *(Public Admin - ૨૦ ગુણ)* | [`public_admin_notes/`](./public_admin_notes/) | **૬** નોટ્સ + `README.md` | [public_admin_notes/README.md](./public_admin_notes/README.md) |
+| **૩** | **જાહેર સેવામાં શિસ્ત અને નૈતિકતા** *(Ethics - ૧૦ ગુણ)* | [`ethics_notes/`](./ethics_notes/) | **૧૦** નોટ્સ + `README.md` | [ethics_notes/README.md](./ethics_notes/README.md) |
+| **૪** | **ગુજરાતનો ઇતિહાસ** *(Gujarat History - ૧૦ ગુણ)* | [`gujarat_history_notes/`](./gujarat_history_notes/) | **૩૭** નોટ્સ (`૦૧–૩૭`) | — *(પોતાની ફાઇલો નીચે યાદીમાં)* |
+| **૫** | **ગુજરાતની ભૂગોળ** *(Gujarat Geography - ૧૦ ગુણ)* | [`gujarat_geography_notes/`](./gujarat_geography_notes/) | **૨૩** નોટ્સ (`૦૧–૨૩`) | [મુખ્ય README (વિભાગ ૭)](../README.md) |
+| **૬** | **ગુજરાતનો સાંસ્કૃતિક વારસો & સાહિત્ય** *(Culture & Literature - ૧૦ ગુણ)* | [`gujarat_culture_notes/`](./gujarat_culture_notes/) | **૨૯** નોટ્સ (`૨૮` વારસો + `૧` સાહિત્ય) | [મુખ્ય README (વિભાગ ૮)](../README.md) |
+
+> 🔗 **સંપૂર્ણ માઇક્રો-સિલેબસ અને તમામ લેક્ચર-લિંક્સ માટે:** [મુખ્ય README.md](../README.md) જુઓ.
