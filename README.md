@@ -564,6 +564,10 @@
     📖 [GENERAL_SCIENCE_BIO_06_CONSERVATION_PLANTS_ANIMALS_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_BIO_06_CONSERVATION_PLANTS_ANIMALS_NOTES_GUJARATI.md)  
     *(વનનાબૂદી & રણનિર્માણ; સંરક્ષિત વિસ્તારો: અભયારણ્ય [બોરી-પંચમઢી] vs રાષ્ટ્રીય ઉદ્યાન [સાતપુડા પ્રથમ અનામત જંગલ, સાગ, ૫૫ રૉક શેલ્ટર્સ] vs પંચમઢી જૈવાવરણ આરક્ષિત વિસ્તાર; વનસ્પતિ-પ્રાણીસૃષ્ટિ; સ્થાનિક જાતિઓ [સાલ, જંગલી આંબો, બાયસન, વિશાળ/ઊડતી ખિસકોલી]; પ્રોજેક્ટ ટાઇગર ૧ એપ્રિલ ૧૯૭૩; નાશઃપ્રાય જાતિઓ & IUCN રેડ ડેટા બુક; સ્થળાંતર; ૧ ટન કાગળ = ૧૭ વૃક્ષો [૫–૭ વખત રિસાયકલ]; પુનઃવનીકરણ & વન સંરક્ષણ અધિનિયમ ૧૯૮૦)*
 
+16. **પર્યાવરણ & જૈવવિવિધતા ૦૧ : જૈવવિવિધતા અને તેનું સંરક્ષણ (Biodiversity & its Conservation — GCERT/NCERT/NBA):**  
+    📖 [GENERAL_SCIENCE_ENV_01_BIODIVERSITY_CONSERVATION_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_01_BIODIVERSITY_CONSERVATION_NOTES_GUJARATI.md)  
+    *(Walter Rosen ૧૯૮૫, Edward Wilson ૩ સ્તર [જનીનિક: Rauwolfia/રેસરપિન, ૫૦k ચોખા; જાતિ: પશ્ચિમ ઘાટ ઉભયજીવી; પરિસ્થિતિકીય: ભારત vs નોર્વે]; Whittaker ૧૯૭૨ [α, β, γ]; IUCN >૧.૫M, Robert May ~૭M, કીટકો ૭૦%+, ભારત ૨.૪% વિસ્તારમાં ૮.૧% વિવિધતા; અક્ષાંશીય ઢોળાવ [એમેઝોન], Humboldt જાતિ-વિસ્તાર [log S = log C + Z log A: Z=૦.૧–૦.૨ નાના, ૦.૬–૧.૨ ખંડ], David Tilman, Paul Ehrlich Rivet Popper; Evil Quartet [નિવાસસ્થાન ૧૪%→૬%, અતિ-દોહન, વિદેશી જાતિ: નાઇલ પર્ચ/જળકુંભી/ગાજરઘાસ, સહ-લુપ્તતા]; In-situ [Norman Myers ૩૬ હોટસ્પોટ્સ — ભારત ૪; ૧૮ BR / ૧૩ MAB (Cold Desert 2025), ૧૦૩ રામસર, પવિત્ર ઉપવનો] vs Ex-situ [-૧૯૬°C ક્રાયોપ્રિઝર્વેશન]; BD Act ૨૦૦૨/૨૦૨૩ [NBA-SBB-BMC PBR], CBD ૧૯૯૨-કાર્તાજેના-નાગોયા & Kunming-Montreal ૩૦×૩૦)*
+
 ---
 
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
