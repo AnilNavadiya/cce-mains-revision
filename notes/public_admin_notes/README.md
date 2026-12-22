@@ -1,7 +1,7 @@
 # 🏛️ જાહેર વહીવટ અને શાસન: સંપૂર્ણ ગુજરાતી રિવિઝન નોટ્સ (Public Administration Index)
-> **GSSSB CCE Mains Group A (Paper 3 / Section 3 - 20 Marks), GPSC Class 1/2 & PSI Mains**  
+> **GSSSB CCE ગ્રુપ–B મુખ્ય પરીક્ષા (જા.ક્ર. ૩૭૮/૨૦૨૫૨૬ — વિભાગ ૩: ૨૦ ગુણ, MCQ Based) & GPSC**  
 > **વિષય:** જાહેર વહીવટ અને શાસન (Public Administration & Governance)  
-> **સ્ત્રોત:** હેમંત શાહ સર (LearningPocket GPSC) ના પ્રમાણિત વ્યાખ્યાનો પર આધારિત.  
+> **સ્ત્રોત:** હેમંત શાહ સર (LearningPocket GPSC) ના પ્રમાણિત વ્યાખ્યાનો, `IGNOU`, `BAOU` અને `GCERT/NCERT` પર આધારિત.  
 
 ---
 
