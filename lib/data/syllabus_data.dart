@@ -43524,6 +43524,7 @@ Census 2011 અનુસાર ગુજરાતની ધર્મવાર �
           microSyllabusPoints: [
             'કમ્પ્યુટરનો પરિચય (GCERT/C-DAC): IPO ચક્ર, GIGO, ઈતિહાસ (Abacus, Pascaline 1642, ચાર્લ્સ બેબેજ 1822/37, એડા લવલેસ, હોલેરિથ IBM, ટ્યુરિંગ, વોન ન્યુમેન 1945 Stored-Program, ENIAC 1946), ૫ પેઢીઓ (Vacuum Tube → Transistor → IC → VLSI → ULSI/AI) & ભારતનું સુપરકમ્પ્યૂટર PARAM 8000 (1991, વિજય ભટકર, C-DAC) / AIRAWAT',
             'કમ્પ્યુટર હાર્ડવેર, મેમરી & સોફ્ટવેર: CPU (ALU-CU-Registers-Cache), Input/Output (MICR, OMR, OCR, ટચસ્ક્રીન, Laser vs Dot Matrix), RAM (SRAM-DRAM Volatile) vs ROM (BIOS, PROM-EPROM-EEPROM), SSD vs HDD, 1 Nibble=4 Bits / 1 Byte=8 Bits (KB→YB 1024), ASCII 7-bit & Unicode, System (OS-Compiler-Interpreter-Assembler) vs Application, CLI vs GUI (WIMP)',
+            'કમ્પ્યૂટરના પ્રકાર (Types of Computers): હેતુ (General vs Special), ટેકનોલોજી (Analog, Digital, Hybrid [પેટ્રોલ પંપ, ICU]), કદ-ક્ષમતા (Micro, Mini [PDP-11], Mainframe [IBM zSeries], Supercomputer [FLOPS — CDC 6600, El Capitan]), Workstation (CAD), Embedded (ABS/વૉશિંગ મશીન), Quantum (Qubit, NQM) & ભારત NSM 2015 (MeitY-DST, C-DAC-IISc, NKN — PARAM Shivay IIT-BHU, PARAM Ananta IIT ગાંધીનગર, Pratyush-Mihir 2018, AIRAWAT)',
             'નેટવર્કિંગ: LAN, WAN, MAN, ટોપોલોજી, IP એડ્રેસ, DNS, IPv4 વિ. IPv6',
             'સાયબર સિક્યુરિટી અને ક્રાઇમ: ફિશિંગ, માલવેર, રેન્સમવેર, ફાયરવોલ, IT Act 2000',
           ],
@@ -43554,6 +43555,41 @@ Census 2011 અનુસાર ગુજરાતની ધર્મવાર �
 * **માપન & કોડ 🔥:** **`1 Nibble = 4 Bits`** · **`1 Byte = 8 Bits`** · **`1024` (`2¹⁰`) નો ક્રમ:** `KB → MB → GB → TB → PB → EB → ZB → YB` (`2⁸⁰` Bytes). **`ASCII`** (`7-bit = 128`) vs **`Unicode`** (ગુજરાતી સહિત વિશ્વની બધી ભાષા).
 * **સોફ્ટવેર & UI:** **`System`** (`OS`, `Compiler` એકસાથે vs `Interpreter` લાઇન-બાય-લાઇન vs `Assembler`) vs **`Application`**; **`CLI`** (`MS-DOS`) vs **`GUI`** (**`WIMP`** — *Windows, Icons, Menus, Pointer*).''',
               tags: ['CPU ALU-CU-SRAM', '1024 KB-YB & BIOS', 'Compiler vs Interpreter'],
+            ),
+            RevisionNoteModel(
+              id: 'sec10_note_it2_1',
+              title: '૩. કમ્પ્યૂટરના પ્રકાર: Analog-Digital-Hybrid & Micro-Mini-Mainframe-Super',
+              markdownContent: '''### 💻 ૩. કમ્પ્યૂટરના પ્રકારો: ટેકનોલોજી, કદ & વિશેષ ઉપકરણો (`GCERT`)
+
+* **હેતુ મુજબ:** **સામાન્ય હેતુ** (*PC, લેપટોપ*) vs **વિશિષ્ટ હેતુ** (*ATM, ટ્રાફિક કંટ્રોલ, MRI*).
+* **ટેકનોલોજી (`Working Principle`):**
+  1. **એનાલોગ (`Analog`):** સતત ભૌતિક રાશિઓ (*વોલ્ટેજ, દબાણ, તાપમાન, ઝડપ*) માપે (`Measure`) — **સ્પીડોમીટર, પારાનું થર્મોમીટર**.
+  2. **ડિજિટલ (`Digital`):** અસતત બાયનરી (`0` & `1`) અંકો પર સર્વોચ્ચ ચોકસાઈથી ગણતરી (`Count`) — **PC, મોબાઇલ**.
+  3. **હાઇબ્રિડ (`Hybrid`):** એનાલોગ (`ઝડપ`) + ડિજિટલ (`ચોકસાઈ`) નો સમન્વય — **પેટ્રોલ પંપ** (*પ્રવાહ એનાલોગ માપે & ડિજિટલ કિંમત બતાવે*) & **હોસ્પિટલ `ICU`/`ECG` મોનિટર**.
+* **કદ & ક્ષમતા (`૪` વર્ગ):**
+  * **માઇક્રો (`PC`):** ૧ વપરાશકર્તા (ડેસ્કટોપ, લેપટોપ, ટેબ્લેટ).
+  * **મિની:** મધ્યમ શ્રેણી, `10–200` વપરાશકર્તા (`PDP-11`, `IBM AS/400`).
+  * **મેઇનફ્રેમ:** હજારો વપરાશકર્તા એકસાથે; જથ્થાબંધ વ્યવહારો — બેંકિંગ, રેલવે રિઝર્વેશન (`IBM zSeries`).
+  * **સુપરકમ્પ્યૂટર:** `FLOPS`/`Petaflops`, સમાંતર પ્રોસેસિંગ — **મોસમ, અવકાશ, સંરક્ષણ** (`CDC 6600`, `Frontier`, `El Capitan`).
+* **વિશેષ:** **વર્કસ્ટેશન** (*`Single-user`, ઉચ્ચ `RAM`/`GPU` — `CAD`, `3D`*) · **એમ્બેડેડ** (*મશીનમાં બેસાડેલ માઇક્રોકન્ટ્રોલર — વૉશિંગ મશીન, કાર `ABS`*) · **ક્વોન્ટમ** (*`Qubit` — `National Quantum Mission`*).''',
+              tags: ['Analog-Digital-Hybrid', 'Micro-Mini-Mainframe', 'Workstation & Embedded'],
+            ),
+            RevisionNoteModel(
+              id: 'sec10_note_it2_2',
+              title: '૪. ભારતનું નેશનલ સુપરકમ્પ્યૂટિંગ મિશન (NSM 2015), PARAM Ananta & Pratyush-Mihir',
+              markdownContent: '''### 🇮🇳 ૪. ભારતમાં સુપરકમ્પ્યૂટિંગ, `NSM (2015)` & મુખ્ય પ્રણાલીઓ (`C-DAC` / `PIB`)
+
+* **નેશનલ સુપરકમ્પ્યૂટિંગ મિશન (`NSM` — `2015`):**
+  * **સંયુક્ત સંચાલન:** **`MeitY`** (ઇલેક્ટ્રોનિક્સ & IT) + **`DST`** (વિજ્ઞાન & ટેકનોલોજી).
+  * **અમલીકરણ:** **`C-DAC` (પુણે)** & **`IISc` (બેંગલુરુ)** દ્વારા **`NKN` (`National Knowledge Network`)** ગ્રીડ મારફતે.
+* **ભારતનાં અગત્યનાં સુપરકમ્પ્યૂટર્સ:**
+  1. **`PARAM 8000` (`1991`, `C-DAC` પુણે):** ભારતનું **પ્રથમ સ્વદેશી સુપરકમ્પ્યૂટર** (**ડૉ. વિજય ભટકર**).
+  2. **`PARAM Shivay` (`ફેબ્રુ. 2019`, `IIT BHU` વારાણસી):** **`NSM` હેઠળ નિર્મિત પ્રથમ સ્વદેશી સુપરકમ્પ્યૂટર** (`833 TeraFlops`).
+  3. **`PARAM Ananta` (`મે 2022`, `IIT ગાંધીનગર`, ગુજરાત) 🔥:** `838 TeraFlops` ક્ષમતા (`Direct Contact Liquid Cooling`), ગુજરાતની સંસ્થામાં સ્થાપિત!
+  4. **`PARAM Pravega` (`IISc`, બેંગલુરુ):** શૈક્ષણિક સંસ્થાઓમાંનું અગ્રણી સુપરકમ્પ્યૂટર.
+  5. **`Pratyush` (`IITM`, પુણે) & `Mihir` (`NCMRWF`, નોઇડા) (`2018`):** **હવામાન આગાહી અને આબોહવા (`Climate`) સંશોધન** (પૃથ્વી વિજ્ઞાન મંત્રાલય).
+  6. **`AIRAWAT` & `PARAM Siddhi-AI` (`C-DAC` પુણે):** વિશ્વની **`TOP500`** યાદીમાં સ્થાન પામેલા **`AI` સુપરકમ્પ્યૂટર્સ**.''',
+              tags: ['NSM 2015 MeitY-DST', 'PARAM Ananta IIT-GN', 'Pratyush-Mihir & AIRAWAT'],
             ),
           ],
           mcqs: [
@@ -43712,6 +43748,162 @@ Census 2011 અનુસાર ગુજરાતની ધર્મવાર �
               correctOptionIndex: 3,
               explanation: 'CLI (MS-DOS / Unix Shell) માં લખાણ આધારિત કમાન્ડ ટાઇપ કરવા પડે; જ્યારે GUI (Windows, macOS, Ubuntu Desktop) WIMP — Windows, Icons, Menus, Pointer આધારિત દ્રશ્ય ઇન્ટરફેસ આપે છે.',
               sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૧ : કમ્પ્યૂટરનો પરિચય (GCERT ધો. ૯/૧૦)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_1',
+              question: 'ઉપયોગના હેતુ (Based on Purpose) મુજબ કમ્પ્યૂટરના પ્રકારો પૈકી "વિશિષ્ટ હેતુના કમ્પ્યૂટર" (Special-Purpose Computer) નું યોગ્ય ઉદાહરણ કયું છે?',
+              options: [
+                'બેંકનું ATM મશીન, ટ્રાફિક સિગ્નલ કંટ્રોલર અને હોસ્પિટલનું MRI સ્કેનર — જે માત્ર એક જ ચોક્કસ કાર્ય માટે રચાયેલા હોય છે',
+                'વર્લ્ડ પ્રોસેસિંગ, ગેમિંગ અને ઇન્ટરનેટ બ્રાઉઝિંગ માટે વપરાતું ઘરનું ડેસ્કટોપ PC',
+                'કોલેજના વિદ્યાર્થીઓનું લેપટોપ',
+                'માઇક્રોસોફ્ટ ઓફિસ ચલાવતું સામાન્ય ટેબ્લેટ',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'સામાન્ય હેતુના (General-Purpose) કમ્પ્યૂટર (PC, લેપટોપ) અનેક કાર્યો કરી શકે, જ્યારે ATM, MRI સ્કેનર, ટ્રાફિક સિગ્નલ કંટ્રોલર અને ઓટોપાયલટ એક જ નિશ્ચિત કાર્ય માટે રચાયેલ Special-Purpose કમ્પ્યૂટર્સ છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_2',
+              question: 'ડેટા સંચાલનના સિદ્ધાંત (Working Principle) અનુસાર "એનાલોગ કમ્પ્યૂટર" (Analog Computer) ની મુખ્ય વિશેષતા કઈ છે?',
+              options: [
+                'તે માત્ર 0 અને 1 બાયનરી અંકો પર જ અત્યંત સચોટ ગણતરી કરે છે',
+                'તેમાં મોટી હાર્ડ ડિસ્ક અને ટેરાબાઇટ જેટલી સંગ્રહ મેમરી હોય છે',
+                'તે વોલ્ટેજ, દબાણ, તાપમાન કે ઝડપ જેવી સતત બદલાતી ભૌતિક રાશિઓ માપે (Measure) છે; ઉદાહરણ તરીકે વાહનનું સ્પીડોમીટર અને પારાનું થર્મોમીટર',
+                'તેનો ઉપયોગ માત્ર રેલવે ટિકિટ રિઝર્વેશનમાં થાય છે',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'Analog કમ્પ્યૂટર સતત ભૌતિક રાશિઓ માપીને ડાયલ કે ગ્રાફ પર રીડિંગ આપે છે (સ્પીડોમીટર, વોલ્ટમીટર, થર્મોમીટર); જ્યારે Digital કમ્પ્યૂટર અસતત 0-1 અંકો પર ગણતરી કરે છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_3',
+              question: 'નીચેનામાંથી કયો વિકલ્પ "હાઇબ્રિડ કમ્પ્યૂટર" (Hybrid Computer) નું સચોટ ઉદાહરણ દર્શાવે છે?',
+              options: [
+                'માત્ર સામાન્ય ગણતરી કરતું પોકેટ કેલ્ક્યુલેટર',
+                'પેટ્રોલ પંપનું ફ્યુઅલ ડિસ્પેન્સર (જે પેટ્રોલનો પ્રવાહ એનાલોગ માપે અને કિંમત-લિટર ડિજિટલમાં બતાવે) તથા હોસ્પિટલ ICU નું ECG/વેન્ટિલેટર મોનિટર',
+                'સાદું પારાનું થર્મોમીટર',
+                'માત્ર ટાઇપરાઇટર મશીન',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'Hybrid કમ્પ્યૂટરમાં એનાલોગની ઝડપ (ભૌતિક માપન) અને ડિજિટલની ચોકસાઈ-મેમરી બંનેનો સમન્વય હોય છે — પેટ્રોલ પંપ અને ICU દર્દી મોનિટરિંગ ઉપકરણો તેનાં ઉત્તમ ઉદાહરણો છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_4',
+              question: 'કદ અને ક્ષમતા મુજબ કમ્પ્યૂટરના વર્ગીકરણમાં "મિની કમ્પ્યૂટર" (Minicomputer) અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'તે માત્ર એક જ વ્યક્તિ માટેનું સૌથી નાનું પોકેટ કમ્પ્યૂટર છે',
+                'તેની ઝડપ સુપરકમ્પ્યૂટર કરતાં હંમેશાં વધુ હોય છે',
+                'તે માત્ર પેટ્રોલ પંપમાં વપરાતું એનાલોગ ઉપકરણ છે',
+                'તે માઇક્રોકમ્પ્યૂટર અને મેઇનફ્રેમ વચ્ચેની મધ્યમ શ્રેણીનું બહુ-વપરાશકર્તા (૧૦–૨૦૦ યુઝર્સ) કમ્પ્યૂટર છે (દા.ત. DEC PDP-11, IBM AS/400)',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'Minicomputers (Mid-range computers) માઇક્રો કરતાં મોટાં અને મેઇનફ્રેમ કરતાં નાનાં હોય છે; તે એકસાથે ડઝનેક થી બસો વપરાશકર્તાઓને સેવા આપી શકે (ઉદા. PDP-11, VAX, IBM AS/400).',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_5',
+              question: 'બેંકિંગ વ્યવહારો, એરલાઇન્સ/રેલવે રિઝર્વેશન અને રાષ્ટ્રીય વસ્તીગણતરી જેવા જથ્થાબંધ ડેટા પ્રોસેસિંગ (Bulk Transactions) માટે હજારો વપરાશકર્તાઓને એકસાથે સેવા આપતું કમ્પ્યૂટર કયું છે?',
+              options: [
+                'મેઇનફ્રેમ કમ્પ્યૂટર (Mainframe Computer — દા.ત. IBM zSeries)',
+                'એમ્બેડેડ કમ્પ્યૂટર (Embedded Computer)',
+                'પામટોપ કમ્પ્યૂટર (Palmtop)',
+                'મર્ક્યુરી થર્મોમીટર',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'Mainframe કમ્પ્યૂટર (જેમ કે IBM zSeries, Unisys ClearPath) ઉચ્ચ વિશ્વસનીયતા અને Throughput સાથે એકસાથે હજારો વપરાશકર્તાઓના અબજો બેંકિંગ/રિઝર્વેશન વ્યવહારો સંભાળે છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_6',
+              question: 'કદ અને ઝડપની દ્રષ્ટિએ "સુપરકમ્પ્યૂટર" (Supercomputer) અંગે નીચેનામાંથી કયું વિધાન સાચું છે?',
+              options: [
+                'તે સૌથી સસ્તું અને માત્ર વિડિયો ગેમ રમવા માટેનું સિંગલ-કોર મશીન છે',
+                'તેની ઝડપ માત્ર KB/s માં મપાય છે',
+                'તે સમાંતર પ્રોસેસિંગ (Parallel Processing) આધારિત સૌથી ઝડપી કમ્પ્યૂટર છે, જેની ઝડપ FLOPS/Petaflops માં મપાય છે (દા.ત. CDC 6600, Frontier, El Capitan, PARAM) — હવામાન આગાહી અને અવકાશ સંશોધનમાં વપરાય',
+                'તેને કોઈ વિશેષ ઠંડક પ્રણાલી (Cooling) ની જરૂર હોતી નથી',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'સુપરકમ્પ્યૂટર સૌથી શક્તિશાળી (Petaflops/Exaflops) અને સમાંતર પ્રોસેસિંગ આધારિત કમ્પ્યૂટર્સ છે (વિશ્વ પ્રથમ CDC 6600; TOP500 માં Frontier, El Capitan વગેરે).',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_7',
+              question: 'CAD (Computer-Aided Design), 3D એનિમેશન, હેવી વીડિયો એડિટિંગ અને એન્જિનિયરિંગ ગણતરી માટે વપરાતા શક્તિશાળી સિંગલ-યુઝર કમ્પ્યૂટરને શું કહે છે?',
+              options: [
+                'પામટોપ (Palmtop)',
+                'એનાલોગ મીટર',
+                'મિની કેલ્ક્યુલેટર',
+                'વર્કસ્ટેશન (Workstation — ઉચ્ચ RAM, મલ્ટી-કોર પ્રોસેસર અને વિશિષ્ટ ગ્રાફિક્સ કાર્ડ ધરાવતું શક્તિશાળી સિંગલ-યુઝર કમ્પ્યૂટર)',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'Workstation દેખાવમાં ડેસ્કટોપ જેવું હોવા છતાં સામાન્ય PC કરતાં ઘણું વધુ શક્તિશાળી હોય છે (વધુ RAM, વિશિષ્ટ GPU) અને CAD, 3D એનિમેશન તથા વૈજ્ઞાનિક ડિઝાઇનમાં વપરાય છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_8',
+              question: 'વૉશિંગ મશીન, માઇક્રોવેવ ઓવન, ડિજિટલ ઘડિયાળ અને કારની ABS બ્રેકિંગ સિસ્ટમની અંદર નિશ્ચિત કામ માટે બેસાડેલા કમ્પ્યૂટરને કયા નામે ઓળખવામાં આવે છે?',
+              options: [
+                'મેઇનફ્રેમ કમ્પ્યૂટર (Mainframe Computer)',
+                'એમ્બેડેડ કમ્પ્યૂટર (Embedded Computer — ઓછા પાવરવાળું સમર્પિત માઇક્રોકન્ટ્રોલર સિસ્ટમ)',
+                'વર્કસ્ટેશન (Workstation)',
+                'સુપરકમ્પ્યૂટર (Supercomputer)',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'Embedded કમ્પ્યૂટર એ કોઈ મોટા મશીનનો આંતરિક ભાગ છે જેમાં ચોક્કસ પ્રોગ્રામ ચિપમાં કાયમી બેસાડેલો હોય છે અને સામાન્ય કીબોર્ડ-મોનિટર વગર જ કામ કરે છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_9',
+              question: 'પરંપરાગત ડિજિટલ કમ્પ્યૂટરના "Bit" ના સ્થાને "ક્વોન્ટમ કમ્પ્યૂટર" (Quantum Computer) માં માહિતીનો મૂળભૂત એકમ શું હોય છે?',
+              options: [
+                'Qubit (જે ક્વોન્ટમ સુપરપોઝિશનને કારણે એકસાથે 0 અને 1 બંને અવસ્થામાં રહી શકે — ભારતનું National Quantum Mission)',
+                'Nibble',
+                'Byte',
+                'Kilobyte',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'ક્વોન્ટમ કમ્પ્યૂટરમાં Bit ને બદલે "Qubit" (Quantum Bit) વપરાય છે, જે Superposition અને Entanglement ના નિયમથી પરંપરાગત કમ્પ્યૂટર કરતાં અતિ ઝડપી ગણતરી કરી શકે છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_10',
+              question: 'ભારતના "નેશનલ સુપરકમ્પ્યૂટિંગ મિશન" (NSM, ૨૦૧૫) નું સંચાલન અને અમલીકરણ કઈ સંસ્થાઓ દ્વારા સંયુક્તપણે કરવામાં આવે છે?',
+              options: [
+                'માત્ર ભારતીય રિઝર્વ બેંક (RBI) અને ISRO દ્વારા',
+                'DRDO અને નીતિ આયોગ દ્વારા',
+                'MeitY અને DST (Department of Science & Technology) દ્વારા સંયુક્ત સંચાલન; તથા C-DAC (પુણે) અને IISc (બેંગલુરુ) દ્વારા NKN ગ્રીડ મારફતે અમલીકરણ',
+                'માત્ર સંરક્ષણ મંત્રાલય અને SEBI દ્વારા',
+              ],
+              correctOptionIndex: 2,
+              explanation: '૨૦૧૫ માં શરૂ કરાયેલ National Supercomputing Mission (NSM) MeitY અને DST નું સંયુક્ત મિશન છે, જેનું અમલીકરણ C-DAC પુણે અને IISc બેંગલુરુ દ્વારા National Knowledge Network (NKN) મારફતે થાય છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_11',
+              question: 'NSM હેઠળ ગુજરાતની IIT ગાંધીનગરમાં મે ૨૦૨૨ માં સ્થાપિત અને IIT (BHU) ખાતે ફેબ્રુઆરી ૨૦૧૯ માં સ્થાપિત ભારતનાં પ્રથમ NSM સુપરકમ્પ્યૂટર્સ અનુક્રમે કયાં છે?',
+              options: [
+                'અનુક્રમે AIRAWAT અને Cray-1',
+                'અનુક્રમે Pratyush અને PARAM 8000',
+                'અનુક્રમે PARAM Pravega અને Mihir',
+                'IIT ગાંધીનગર: PARAM Ananta (મે ૨૦૨૨, 838 TeraFlops, Liquid Cooling); અને NSM હેઠળ નિર્મિત પ્રથમ: PARAM Shivay (ફેબ્રુ. ૨૦૧૯, IIT-BHU વારાણસી)',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'NSM હેઠળ પ્રથમ સ્વદેશી સુપરકમ્પ્યૂટર "PARAM Shivay" (ફેબ્રુઆરી ૨૦૧૯, IIT-BHU) હતું; જ્યારે મે ૨૦૨૨ માં IIT ગાંધીનગર (ગુજરાત) ખાતે 838 TeraFlops ક્ષમતા ધરાવતું "PARAM Ananta" સ્થાપિત કરાયું.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_it2_12',
+              question: 'ભારતનાં હવામાન આગાહી સુપરકમ્પ્યૂટર્સ "પ્રત્યુષ અને મિહિર" (Pratyush & Mihir) તથા AI સુપરકમ્પ્યૂટર "AIRAWAT" અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'Pratyush અને Mihir એમાત્ર બેંકિંગ વ્યવહારો માટેનાં Mainframe કમ્પ્યૂટર્સ છે',
+                'Pratyush (IITM પુણે) અને Mihir (NCMRWF નોઇડા, ૨૦૧૮) હવામાન અને આબોહવા આગાહી માટે છે; જ્યારે AIRAWAT અને PARAM Siddhi-AI (C-DAC પુણે) વિશ્વની TOP500 યાદીમાં સ્થાન પામ્યાં છે',
+                'AIRAWAT ની સ્થાપના IIT ગાંધીનગરમાં માત્ર થર્મોમીટર માપવા થઈ છે',
+                'ભારતમાં હવામાન આગાહી માટે કોઈ સુપરકમ્પ્યૂટર નથી',
+              ],
+              correctOptionIndex: 1,
+              explanation: '૨૦૧૮ માં સ્થાપિત Pratyush (IITM પુણે) અને Mihir (NCMRWF નોઇડા) પૃથ્વી વિજ્ઞાન મંત્રાલય હેઠળ હવામાન-આબોહવા સંશોધન માટે છે; જ્યારે C-DAC પુણે સ્થિત AIRAWAT અને PARAM Siddhi-AI અગ્રણી AI સુપરકમ્પ્યૂટર્સ છે.',
+              sourceVideoTitle: 'ઇન્ફોર્મેશન ટેકનોલોજી ૦૨ : કમ્પ્યૂટરના પ્રકાર (GCERT & NSM)',
             ),
           ],
         ),

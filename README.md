@@ -580,6 +580,10 @@
     📖 [GENERAL_SCIENCE_IT_01_INTRODUCTION_TO_COMPUTERS_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_IT_01_INTRODUCTION_TO_COMPUTERS_NOTES_GUJARATI.md)  
     *(IPO ચક્ર, GIGO; ઈતિહાસ: Abacus, Pascaline 1642, ચાર્લ્સ બેબેજ [ડિફરન્સ 1822 / એનાલિટીકલ 1837], એડા લવલેસ પ્રથમ પ્રોગ્રામર, હર્મન હોલેરિથ IBM, એલન ટ્યુરિંગ, વોન ન્યુમેન 1945 Stored-Program, ENIAC 1946; ૫ પેઢીઓ [Vacuum Tube → Transistor → IC → VLSI માઇક્રોપ્રોસેસર → ULSI/AI]; પ્રકારો & સુપરકમ્પ્યૂટર [CDC 6600, ભારત PARAM 8000 (1991, વિજય ભટકર, C-DAC પુણે), PARAM Siddhi-AI, AIRAWAT]; CPU [ALU, CU, Registers, Cache]; Input-Output [MICR, OMR, OCR, ટચસ્ક્રીન બંને, Laser/Inkjet vs Dot Matrix]; RAM [SRAM vs DRAM Volatile] & ROM [BIOS, PROM-EPROM-EEPROM]; 1 Nibble=4 Bits, 1 Byte=8 Bits, KB→YB 1024; ASCII 7-bit & Unicode; System/Compiler-Interpreter vs Application, CLI vs GUI WIMP)*
 
+20. **ઇન્ફોર્મેશન ટેકનોલોજી (IT) ૦૨ : કમ્પ્યૂટરના પ્રકાર (Types of Computers — GCERT & NSM/C-DAC):**  
+    📖 [GENERAL_SCIENCE_IT_02_TYPES_OF_COMPUTERS_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_IT_02_TYPES_OF_COMPUTERS_NOTES_GUJARATI.md)  
+    *(હેતુ: General vs Special-Purpose [ATM, MRI]; ટેકનોલોજી: Analog [સતત ભૌતિક — સ્પીડોમીટર, થર્મોમીટર] vs Digital [0/1 બાયનરી] vs Hybrid [પેટ્રોલ પંપ, ICU મોનિટર]; કદ-ક્ષમતા: Microcomputer [Desktop, Laptop, Tablet], Minicomputer [PDP-11, AS/400], Mainframe [IBM zSeries — બેંકિંગ/રેલવે Bulk], Supercomputer [FLOPS/Petaflops — CDC 6600, Frontier, El Capitan]; વિશેષ: Workstation [CAD/3D], Embedded System [વૉશિંગ મશીન, ABS], Client-Server, Quantum [Qubit, NQM]; ભારત NSM 2015 [MeitY+DST, C-DAC & IISc, NKN] — PARAM 8000, PARAM Shivay 2019 IIT-BHU, PARAM Ananta 2022 IIT-ગાંધીનગર [838 TF], Pratyush-Mihir 2018 હવામાન, AIRAWAT)*
+
 ---
 
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
