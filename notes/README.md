@@ -10,6 +10,6 @@
 | **૪** | **ગુજરાતનો ઇતિહાસ** *(Gujarat History - ૧૦ ગુણ)* | [`gujarat_history_notes/`](./gujarat_history_notes/) | **૩૭** નોટ્સ (`૦૧–૩૭`) | — *(પોતાની ફાઇલો નીચે યાદીમાં)* |
 | **૫** | **ગુજરાતની ભૂગોળ** *(Gujarat Geography - ૧૦ ગુણ)* | [`gujarat_geography_notes/`](./gujarat_geography_notes/) | **૨૩** નોટ્સ (`૦૧–૨૩`) | [મુખ્ય README (વિભાગ ૭)](../README.md) |
 | **૬** | **ગુજરાતનો સાંસ્કૃતિક વારસો & સાહિત્ય** *(Culture & Literature - ૧૦ ગુણ)* | [`gujarat_culture_notes/`](./gujarat_culture_notes/) | **૨૯** નોટ્સ (`૨૮` વારસો + `૧` સાહિત્ય) | [મુખ્ય README (વિભાગ ૮)](../README.md) |
-| **૭** | **સામાન્ય વિજ્ઞાન, પર્યાવરણ & IT** *(Science, Environment & IT - ૨૦ ગુણ)* | [`science_notes/`](./science_notes/) | **૪** નોટ્સ (*રસાયણ ૦૨, ભૌતિક ૦૨–૦૪*) | [મુખ્ય README (વિભાગ ૧૦)](../README.md) |
+| **૭** | **સામાન્ય વિજ્ઞાન, પર્યાવરણ & IT** *(Science, Environment & IT - ૨૦ ગુણ)* | [`science_notes/`](./science_notes/) | **૫** નોટ્સ (*રસાયણ ૦૨, ભૌતિક ૦૨–૦૪, ૦૮*) | [મુખ્ય README (વિભાગ ૧૦)](../README.md) |
 
 > 🔗 **સંપૂર્ણ માઇક્રો-સિલેબસ અને તમામ લેક્ચર-લિંક્સ માટે:** [મુખ્ય README.md](../README.md) જુઓ.
