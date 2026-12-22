@@ -568,6 +568,10 @@
     📖 [GENERAL_SCIENCE_ENV_01_BIODIVERSITY_CONSERVATION_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_01_BIODIVERSITY_CONSERVATION_NOTES_GUJARATI.md)  
     *(Walter Rosen ૧૯૮૫, Edward Wilson ૩ સ્તર [જનીનિક: Rauwolfia/રેસરપિન, ૫૦k ચોખા; જાતિ: પશ્ચિમ ઘાટ ઉભયજીવી; પરિસ્થિતિકીય: ભારત vs નોર્વે]; Whittaker ૧૯૭૨ [α, β, γ]; IUCN >૧.૫M, Robert May ~૭M, કીટકો ૭૦%+, ભારત ૨.૪% વિસ્તારમાં ૮.૧% વિવિધતા; અક્ષાંશીય ઢોળાવ [એમેઝોન], Humboldt જાતિ-વિસ્તાર [log S = log C + Z log A: Z=૦.૧–૦.૨ નાના, ૦.૬–૧.૨ ખંડ], David Tilman, Paul Ehrlich Rivet Popper; Evil Quartet [નિવાસસ્થાન ૧૪%→૬%, અતિ-દોહન, વિદેશી જાતિ: નાઇલ પર્ચ/જળકુંભી/ગાજરઘાસ, સહ-લુપ્તતા]; In-situ [Norman Myers ૩૬ હોટસ્પોટ્સ — ભારત ૪; ૧૮ BR / ૧૩ MAB (Cold Desert 2025), ૧૦૩ રામસર, પવિત્ર ઉપવનો] vs Ex-situ [-૧૯૬°C ક્રાયોપ્રિઝર્વેશન]; BD Act ૨૦૦૨/૨૦૨૩ [NBA-SBB-BMC PBR], CBD ૧૯૯૨-કાર્તાજેના-નાગોયા & Kunming-Montreal ૩૦×૩૦)*
 
+17. **પર્યાવરણ & જૈવવિવિધતા ૦૨ : પર્યાવરણીય સમસ્યાઓ (Environmental Issues — NCERT ધો. ૧૨, પ્ર. ૧૬ & CPCB):**  
+    📖 [GENERAL_SCIENCE_ENV_02_ENVIRONMENTAL_ISSUES_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_02_ENVIRONMENTAL_ISSUES_NOTES_GUJARATI.md)  
+    *(હવાઈ પ્રદૂષણ: EPA 1986, Air Act 1981/1987 [ધ્વનિ], ESP 99%+ PM, સ્ક્રબર SO₂, કેટાલિટિક કન્વર્ટર [Pt-Pd-Rh + Unleaded Petrol], PM₂.₅ ≤2.5 µm, દિલ્હી CNG 2002, BS-VI 1 Apr 2020, CPCB AQI [8 પ્રદૂષક, 6 શ્રેણી]; જળ: Water Act 1974 [CPCB], 0.1% અશુદ્ધિ, BOD વિ. DO, આલ્ગલ બ્લૂમ & યુટ્રોફિકેશન, જૈવવિશાલન [DDT 0.003 ppb → 25 ppm], FOAM Arcata Marsh & EcoSan; કચરો: Ahmed Khan Polyblend + Bitumen 3x, Single-Use Plastic Ban 1 Jul 2022, રમેશ ચંદ્ર ડાગર Organic Farming, 500m પરમાણુ કચરો; GHGs [CO₂ 60%, CH₄ 20%, CFC 14%, N₂O 6%], -18°C vs +15°C; ઓઝોન: Dobson Units, UV-B Snow Blindness, Montreal 1987/89 & Kigali 2016 HFCs; જન-આંદોલન: અમૃતા દેવી બિશ્નોઈ 1731 [ખેજડી 363], ચિપકો 1974, JFM 1980s, વન નીતિ 1988 33%/67%)*
+
 ---
 
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
