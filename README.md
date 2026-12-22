@@ -576,6 +576,10 @@
     📖 [GENERAL_SCIENCE_ENV_03_DISASTER_MANAGEMENT_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_03_DISASTER_MANAGEMENT_NOTES_GUJARATI.md)  
     *(Risk = Hazard × Vulnerability × Exposure / Capacity; આપત્તિ ચક્ર [પૂર્વ-દરમિયાન-બાદ]; GSDMA 8 Feb 2001 & Gujarat DM Act 2003 [ભારતમાં પ્રથમ]; DM Act 2005 [NDMA PM+9, NEC ગૃહ સચિવ, SDMA CM, SEC મુખ્ય સચિવ, DDMA કલેક્ટર+જિ.પં.પ્રમુખ, NDRF, NIDM] & Amendment Act 2025 [UDMA, NCMC વૈધાનિક, ડેટાબેઝ]; 15મું નાણાપંચ SDRMF 75:25 / 90:10; BIS ભૂકંપ ઝોન V [કચ્છ]-IV-III-II, IMD કોડ [Green-Yellow-Orange-Red], INCOIS સુનામી હૈદરાબાદ, GSI-CWC; GLOFs, અમદાવાદ HAP 2013, ભોપાલ MIC 1984, મોરબી 1979; Sendai Framework 2015–2030 [4 પ્રાથમિકતા Build Back Better & 7 લક્ષ્યાંકો], CDRI 2019 દિલ્હી, સુભાષચંદ્ર બોઝ પુરસ્કાર 23 Jan [₹51L/₹5L], IDDRR 13 Oct)*
 
+19. **ઇન્ફોર્મેશન ટેકનોલોજી (IT) ૦૧ : કમ્પ્યૂટરનો પરિચય (Introduction to Computers — GCERT/C-DAC):**  
+    📖 [GENERAL_SCIENCE_IT_01_INTRODUCTION_TO_COMPUTERS_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_IT_01_INTRODUCTION_TO_COMPUTERS_NOTES_GUJARATI.md)  
+    *(IPO ચક્ર, GIGO; ઈતિહાસ: Abacus, Pascaline 1642, ચાર્લ્સ બેબેજ [ડિફરન્સ 1822 / એનાલિટીકલ 1837], એડા લવલેસ પ્રથમ પ્રોગ્રામર, હર્મન હોલેરિથ IBM, એલન ટ્યુરિંગ, વોન ન્યુમેન 1945 Stored-Program, ENIAC 1946; ૫ પેઢીઓ [Vacuum Tube → Transistor → IC → VLSI માઇક્રોપ્રોસેસર → ULSI/AI]; પ્રકારો & સુપરકમ્પ્યૂટર [CDC 6600, ભારત PARAM 8000 (1991, વિજય ભટકર, C-DAC પુણે), PARAM Siddhi-AI, AIRAWAT]; CPU [ALU, CU, Registers, Cache]; Input-Output [MICR, OMR, OCR, ટચસ્ક્રીન બંને, Laser/Inkjet vs Dot Matrix]; RAM [SRAM vs DRAM Volatile] & ROM [BIOS, PROM-EPROM-EEPROM]; 1 Nibble=4 Bits, 1 Byte=8 Bits, KB→YB 1024; ASCII 7-bit & Unicode; System/Compiler-Interpreter vs Application, CLI vs GUI WIMP)*
+
 ---
 
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
