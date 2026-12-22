@@ -491,6 +491,17 @@
 
 ---
 
+## 🔬 વિભાગ ૧૦: સામાન્ય વિજ્ઞાન, પર્યાવરણ અને ઇન્ફોર્મેશન ટેકનોલોજી (Science, Environment & IT - ૨૦ ગુણ)
+> **માસ્ટર નોટ્સ ફોલ્ડર:** [`./notes/science_notes/`](./notes/science_notes/)  
+> **વિડિયો લેક્ચર સ્ત્રોત:** કિશન પટેલ સર (Teaching Kishan)
+
+1. **રસાયણ વિજ્ઞાન ૦૨ : અણુ અને પરમાણુ (Atoms, Molecules & Atomic Structure — GCERT/NCERT ધો. ૯ આધારિત):**  
+   📖 [GENERAL_SCIENCE_CHEM_02_ATOMS_AND_MOLECULES_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_CHEM_02_ATOMS_AND_MOLECULES_NOTES_GUJARATI.md)  
+   🎥 [Teaching Kishan - રસાયણ વિજ્ઞાન 02 : અણુ અને પરમાણુ Video](https://youtu.be/S5CyX6IYjdg)  
+   *(મહર્ષિ કણાદ 'પરમાણુ' & ડેમોક્રિટસ 'એટમ', દળ સંચય [લેવોઇઝિયર ૧૭૮૯] & નિશ્ચિત પ્રમાણ [પ્રુસ્ટ: H₂O ૧:૮, CO₂ ૩:૮], ડાલ્ટન સિદ્ધાંત ૧૮૦૮, IUPAC સંજ્ઞા & લેટિન નામો [Na, K, Fe, Cu, Ag, Au, Hg, Pb, W], પરમાણ્વીય દળ 'u' [C-12 નો 1/12], પરમાણ્વીયતા [He, O₂, O₃, P₄, S₈], બહુપરમાણ્વીય આયનો & સૂત્રો, મોલ સંકલ્પના [એવોગેડ્રો અચળાંક ૬.૦૨૨×૧૦²³], અવપરમાણ્વીય કણો [e⁻ થોમસન, p⁺ ગોલ્ડસ્ટાઇન, n⁰ ચેડવિક], થોમસન-રુથરફોર્ડ-બોહર મોડેલ્સ [2n², K-L-M-N], સમસ્થાનિકો [H-૧,૨,૩; U-૨૩૫, Co-૬૦ કેન્સર, I-૧૩૧ ગોઇટર] vs સમદળીય [Ar-૪૦, Ca-૪૦])*
+
+---
+
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
 
 ### પગલું ૧: ગીટ કમિટ કરો (Commit code)
