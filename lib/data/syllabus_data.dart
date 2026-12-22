@@ -44129,6 +44129,205 @@ Census 2011 અનુસાર ગુજરાતની ધર્મવાર �
             'ભારતનો નેટ ઝીરો લક્ષ્યાંક: વર્ષ ૨૦૭૦',
           ],
         ),
+        TopicModel(
+          id: 'sec10_top7',
+          sectionId: 10,
+          title: 'આપત્તિ વ્યવસ્થાપન અને પર્યાવરણ-સંબંધિત મુદ્દાઓ: NDMA, GSDMA, Sendai Framework',
+          microSyllabusPoints: [
+            'આપત્તિ જોખમ (Risk = Hazard × Vulnerability × Exposure / Capacity) & આપત્તિ વ્યવસ્થાપન ચક્ર (પૂર્વ-દરમિયાન-બાદ)',
+            'GSDMA (8 ફેબ્રુ. 2001) & Gujarat DM Act 2003 (ભારતમાં પ્રથમ); DM Act 2005 (NDMA PM+9, NEC, SDMA, DDMA) & સુધારો 2025 (UDMA, NCMC, ડેટાબેઝ)',
+            '15મું નાણાપંચ (SDRMF/NDRMF 75:25 & 90:10), BIS ભૂકંપ ઝોન (V-IV-III-II), IMD રંગ કોડ (Green-Yellow-Orange-Red) & INCOIS સુનામી (હૈદરાબાદ)',
+            'પર્યાવરણ-આધારિત આપત્તિઓ (GLOFs, અમદાવાદ HAP 2013, ભોપાલ MIC 1984, મોરબી 1979, GSI-CWC), Sendai (4 પ્રાથમિકતા & 7 લક્ષ્યાંક), CDRI 2019 & પુરસ્કાર',
+          ],
+          notes: [
+            RevisionNoteModel(
+              id: 'sec10_note_dm_1',
+              title: '૧. DM Act 2005 & 2025, GSDMA (2001), ૩-સ્તરીય માળખું (NDMA-DDMA) & SDRF ભંડોળ',
+              markdownContent: '''### 🏛️ ૧. આપત્તિ વ્યવસ્થાપન ચક્ર, `GSDMA` & `DM Act 2005 / 2025`
+
+* **જોખમ (`Risk`):** `Risk = (Hazard × Vulnerability × Exposure) / Capacity`. **૩ તબક્કા:** **પૂર્વ** (`Prevention, Mitigation, Preparedness`) · **દરમિયાન** (`Response, Rescue`) · **બાદ** (`Recovery, Rehabilitation, Reconstruction — Build Back Better`).
+* **`GSDMA` (`ગુજરાત પ્રથમ`):** `26 જાન્યુ. 2001` ભુજ ભૂકંપ બાદ **`8 ફેબ્રુઆરી 2001`** ના રોજ સ્થાપના; **`Gujarat DM Act 2003`** રાષ્ટ્રીય કાયદા પહેલાંનો ભારતનો પ્રથમ રાજ્ય કાયદો! (`ISR`, ગાંધીનગર).
+* **`DM Act 2005` (`23 ડિસે. 2005`, નોડલ: `MHA` / દુષ્કાળ: કૃષિ મંત્રાલય):**
+  * **`NDMA`:** અધ્યક્ષ **વડાપ્રધાન** + મહત્તમ **`9` સભ્યો** · **`NEC`:** કેન્દ્રીય **ગૃહ સચિવ**.
+  * **`SDMA`:** **મુખ્યમંત્રી** · **`SEC`:** રાજ્યના **મુખ્ય સચિવ**.
+  * **`DDMA` (`કલમ 25`):** અધ્યક્ષ **જિલ્લા કલેક્ટર** · **સહ-અધ્યક્ષ: જિલ્લા પંચાયત પ્રમુખ**.
+  * **`NDRF`** (`CAPFs` બટાલિયનો) & **`NIDM`** (નવી દિલ્હી — તાલીમ).
+* **`DM (Amendment) Act 2025` (`29 માર્ચ 2025`):** શહેરો માટે **`UDMA`**, **`NCMC`** ને વૈધાનિક દરજ્જો & રાષ્ટ્રીય-રાજ્ય **આપત્તિ ડેટાબેઝ**.
+* **`15મું નાણાપંચ` (`SDRMF`/`NDRMF`):** `Mitigation` + `Response` બારી; હિસ્સો **`75:25`** (*સામાન્ય રાજ્યો*) & **`90:10`** (*ઉત્તર-પૂર્વ/હિમાલય*).''',
+              tags: ['GSDMA & Gujarat Act 2003', 'DM Act 2005 & 2025', 'NDMA-DDMA & SDRF 75:25'],
+            ),
+            RevisionNoteModel(
+              id: 'sec10_note_dm_2',
+              title: '૨. ભૂકંપ ઝોન, IMD કોડ, INCOIS, પર્યાવરણ આપત્તિઓ (GLOF/HAP) & Sendai Framework',
+              markdownContent: '''### 🌊 ૨. ઝોન, ચેતવણી કોડ, પર્યાવરણ આપત્તિઓ & `Sendai (2015–2030)`
+
+* **ભૂકંપ ઝોન (`BIS IS-1893`):** **ઝોન V (`Very High`)** — **કચ્છ (ગુજરાત)**, પૂર્વોત્તર, હિમાલય, આંદામાન-નિકોબાર; **ઝોન IV** (`દિલ્હી NCR`); **ઝોન III** (`અમદાવાદ/મધ્ય-દક્ષિણ ગુજરાત`); **ઝોન II** (`દક્ષિણ ઉચ્ચપ્રદેશ`).
+* **`IMD` રંગ કોડ:** **Green** (`સામાન્ય`) · **Yellow** (`સતર્ક/Watch`) · **Orange** (`તૈયાર રહો/Warning`) · **Red** (`તાત્કાલિક પગલાં/Action`).
+* **નોડલ એજન્સી:** **સુનામી** → **`INCOIS` (હૈદરાબાદ, `24×7` `ITEWC`)** · **ભૂસ્ખલન** → **`GSI`** · **પૂર** → **`CWC`**.
+* **પર્યાવરણ-આધારિત આપત્તિઓ:** **`GLOF`** (*કેદારનાથ `2013`, ચમોલી `2021`, સિક્કિમ `2023`*) · **અમદાવાદ `Heat Action Plan (2013)`** (દક્ષિણ એશિયાનો પ્રથમ) · **ભોપાલ (`1984`, `MIC`)** → `EPA 1986` & `PLIA 1991` · **વિઝાગ (`2020`, `Styrene`)** · **મોરબી મચ્છુ-૨ (`11 ઓગસ્ટ 1979`)**.
+* **વૈશ્વિક & પુરસ્કાર:** **`Sendai Framework (2015–2030)`** (`Hyogo` નું અનુગામી) — **`4` પ્રાથમિકતા** (`Build Back Better`) & **`7` લક્ષ્યાંકો (`A–G`)**; **`CDRI (2019, નવી દિલ્હી)`**; **સુભાષચંદ્ર બોઝ આપદા પ્રબંધન પુરસ્કાર (`23 જાન્યુઆરી`: સંસ્થા ₹૫૧ લાખ, વ્યક્તિ ₹૫ લાખ)**; **`IDDRR`: `13 ઓક્ટોબર`**.''',
+              tags: ['BIS ઝોન V કચ્છ & INCOIS', 'IMD કોડ & GLOF-HAP', 'Sendai 4-7 & CDRI'],
+            ),
+          ],
+          mcqs: [
+            McqModel(
+              id: 'sec10_mcq_dm_1',
+              question: 'આપત્તિ વ્યવસ્થાપનમાં જોખમ (Risk) નું પ્રમાણભૂત સૂત્ર અને "પૂર્વ-આપત્તિ" (Pre-Disaster) તબક્કામાં કયા ઘટકોનો સમાવેશ થાય છે?',
+              options: [
+                'Risk = (Hazard × Vulnerability × Exposure) / Capacity; અને પૂર્વ-આપત્તિ તબક્કામાં નિવારણ (Prevention), શમન (Mitigation) અને પૂર્વતૈયારી (Preparedness) આવે છે',
+                'Risk = Capacity × Preparedness; અને પૂર્વ-આપત્તિમાં માત્ર પુનર્વસન આવે છે',
+                'ક્ષમતા (Capacity) વધવાથી આપત્તિનું જોખમ (Risk) બમણું થઈ જાય છે',
+                'શમન (Mitigation) માત્ર આપત્તિ પૂરી થયા પછી જ કરવામાં આવે છે',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'UNDRR મુજબ Risk = (Hazard × Vulnerability × Exposure) / Capacity — એટલે સમુદાયની ક્ષમતા જેટલી વધુ, જોખમ તેટલું ઓછું. પૂર્વ-આપત્તિ તબક્કામાં Prevention, Mitigation અને Preparedness આવે છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_2',
+              question: 'ભારતમાં રાજ્ય કક્ષાએ આપત્તિ વ્યવસ્થાપન ક્ષેત્રે ગુજરાત અને GSDMA ની ઐતિહાસિક પહેલ અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'GSDMA ની સ્થાપના રાષ્ટ્રીય DM Act, 2005 પછી વર્ષ ૨૦૧૦ માં થઈ હતી',
+                'ગુજરાતમાં રાજ્ય કક્ષાનો કોઈ અલગ આપત્તિ વ્યવસ્થાપન કાયદો નથી',
+                '૨૬ જાન્યુઆરી ૨૦૦૧ ના ભુજ ભૂકંપ બાદ ગુજરાતે ભારતમાં સૌપ્રથમ ૮ ફેબ્રુઆરી ૨૦૦૧ ના રોજ GSDMA ની સ્થાપના કરી અને Gujarat State DM Act, 2003 ઘડ્યો (રાષ્ટ્રીય કાયદા પહેલાં)',
+                'Institute of Seismological Research (ISR) મુંબઈમાં આવેલું છે',
+              ],
+              correctOptionIndex: 2,
+              explanation: '૨૦૦૧ ના વિનાશક ભુજ ભૂકંપ બાદ ગુજરાતે ૮ ફેબ્રુઆરી ૨૦૦૧ ના રોજ ભારતનું પ્રથમ રાજ્ય આપત્તિ વ્યવસ્થાપન સત્તામંડળ (GSDMA) સ્થાપ્યું અને ૨૦૦૩ માં દેશનો પ્રથમ રાજ્ય આપત્તિ કાયદો પસાર કર્યો; ISR ગાંધીનગરમાં આવેલું છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_3',
+              question: 'આપત્તિ વ્યવસ્થાપન અધિનિયમ, ૨૦૦૫ (DM Act, 2005) હેઠળ NDMA અને NEC ના અધ્યક્ષપદે અનુક્રમે કોણ હોય છે?',
+              options: [
+                'NDMA: કેન્દ્રીય ગૃહ મંત્રી; NEC: વડાપ્રધાન',
+                'NDMA: ભારતના રાષ્ટ્રપતિ; NEC: સંરક્ષણ સચિવ',
+                'NDMA: નીતિ આયોગના CEO; NEC: નાણાં મંત્રી',
+                'NDMA ના હોદ્દાની રૂએ અધ્યક્ષ વડાપ્રધાન (અને વધુમાં વધુ ૯ અન્ય સભ્યો); NEC (National Executive Committee) ના અધ્યક્ષ કેન્દ્રીય ગૃહ સચિવ હોય છે',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'DM Act 2005 (૨૩ ડિસેમ્બર ૨૦૦૫) મુજબ NDMA ના અધ્યક્ષ વડાપ્રધાન (વધુમાં વધુ ૯ સભ્યો સહિત) અને NEC ના અધ્યક્ષ Union Home Secretary હોય છે. રાજ્યમાં SDMA ના CM અને SEC ના Chief Secretary હોય છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_4',
+              question: 'DM Act, 2005 ની કલમ ૨૫ હેઠળ જિલ્લા આપત્તિ વ્યવસ્થાપન સત્તામંડળ (DDMA) ના અધ્યક્ષ અને સહ-અધ્યક્ષ (Co-Chairperson) તરીકે કોણ હોય છે?',
+              options: [
+                'અધ્યક્ષ: જિલ્લા પોલીસ અધિક્ષક (SP); સહ-અધ્યક્ષ: ધારાસભ્ય',
+                'અધ્યક્ષ: જિલ્લા કલેક્ટર / મેજિસ્ટ્રેટ; સહ-અધ્યક્ષ: ચૂંટાયેલી સ્થાનિક સંસ્થા (જિલ્લા પંચાયત) ના પ્રમુખ',
+                'અધ્યક્ષ: રાજ્યના મુખ્યમંત્રી; સહ-અધ્યક્ષ: કેન્દ્રીય ગૃહ સચિવ',
+                'DDMA માં માત્ર સરકારી અધિકારીઓ જ હોય છે, કોઈ ચૂંટાયેલા જનપ્રતિનિધિ હોતા નથી',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'કલમ ૨૫ મુજબ DDMA વહીવટ અને લોકશાહી શાસન વચ્ચે સેતુ રચે છે — જેમાં જિલ્લા કલેક્ટર અધ્યક્ષ અને જિલ્લા પંચાયત પ્રમુખ હોદ્દાની રૂએ સહ-અધ્યક્ષ (Co-Chairperson) હોય છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_5',
+              question: 'આપત્તિ વ્યવસ્થાપન (સુધારો) અધિનિયમ, ૨૦૨૫ (DM Amendment Act, 2025 — Act No. 10 of 2025) દ્વારા કઈ મહત્વની નવી જોગવાઈ ઉમેરવામાં આવી છે?',
+              options: [
+                'રાજ્યની રાજધાનીઓ અને મોટા શહેરો માટે શહેરી આપત્તિ વ્યવસ્થાપન સત્તામંડળ (UDMA), NCMC ને વૈધાનિક દરજ્જો તથા રાષ્ટ્રીય-રાજ્ય આપત્તિ ડેટાબેઝનું નિર્માણ',
+                'NDRF અને SDMA ને સંપૂર્ણપણે નાબૂદ કરવા',
+                'માત્ર દરિયાઈ જહાજોના અકસ્માત માટે અલગ કાયદો બનાવવો',
+                'દુષ્કાળને આપત્તિની યાદીમાંથી હટાવી દેવો',
+              ],
+              correctOptionIndex: 0,
+              explanation: '૨૯ માર્ચ ૨૦૨૫ ના રોજ મંજૂર થયેલા DM (Amendment) Act, 2025 દ્વારા શહેરી જોખમો માટે UDMA ની રચના, NCMC & HLC ને વૈધાનિક દરજ્જો અને રાષ્ટ્રીય/રાજ્ય આપત્તિ ડેટાબેઝ ફરજિયાત બનાવાયા.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_6',
+              question: '૧૫મા નાણાપંચ (૨૦૨૧–૨૬) અનુસાર રાજ્ય આપત્તિ જોખમ વ્યવસ્થાપન ભંડોળ (SDRMF / SDRF) માં કેન્દ્ર અને રાજ્ય સરકાર વચ્ચે ફંડની વહેંચણીનું પ્રમાણ કેટલું હોય છે?',
+              options: [
+                'તમામ રાજ્યો માટે ૧૦૦% કેન્દ્ર અને ૦% રાજ્ય',
+                'સામાન્ય રાજ્યો માટે ૫૦:૫૦ અને હિમાલયન રાજ્યો માટે ૫૦:૫૦',
+                'સામાન્ય રાજ્યો માટે ૭૫:૨૫ (કેન્દ્ર:રાજ્ય) અને ઉત્તર-પૂર્વી તથા હિમાલયન રાજ્યો માટે ૯૦:૧૦ (તથા રાહત ઉપરાંત શમન — Mitigation બારી ઉમેરાઈ)',
+                'સામાન્ય રાજ્યો માટે ૨૫:૭૫ (કેન્દ્ર ૨૫%, રાજ્ય ૭૫%)',
+              ],
+              correctOptionIndex: 2,
+              explanation: '૧૫મા નાણાપંચે SDRF/NDRF ને SDRMF/NDRMF માં પુનર્ગઠિત કરી Mitigation Fund ની અલગ બારી આપી તથા સામાન્ય રાજ્યો માટે 75:25 અને પૂર્વોત્તર/હિમાલયન રાજ્યો માટે 90:10 નો હિસ્સો જાળવી રાખ્યો.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_7',
+              question: 'ભારતીય માનક બ્યુરો (BIS IS 1893) ના ભૂકંપ ઝોન વર્ગીકરણ મુજબ ગુજરાતનો કચ્છ પ્રદેશ અને અમદાવાદ અનુક્રમે કયા ભૂકંપ ઝોનમાં આવે છે?',
+              options: [
+                'કચ્છ: ઝોન II (ઓછું જોખમ); અમદાવાદ: ઝોન I',
+                'સમગ્ર ગુજરાત ઝોન II માં આવે છે',
+                'કચ્છ: ઝોન III; અમદાવાદ: ઝોન V',
+                'કચ્છ: ઝોન V (અતિ ઉચ્ચ જોખમ); અમદાવાદ અને મધ્ય-દક્ષિણ ગુજરાતના મોટા ભાગો: ઝોન III (મધ્યમ જોખમ)',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'BIS IS 1893 મુજબ ભારત ૪ ભૂકંપ ઝોન (II, III, IV, V) માં વહેંચાયેલું છે: ગુજરાતનું કચ્છ, ઉત્તર-પૂર્વ ભારત, ઉત્તરાખંડ-હિમાચલ અને આંદામાન-નિકોબાર સર્વાધિક જોખમી "ઝોન V" માં અને અમદાવાદ સહિત ઘણો ભાગ "ઝોન III" માં આવે છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_8',
+              question: 'ભારતીય હવામાન વિભાગ (IMD) ના વાવાઝોડા ચેતવણી રંગ કોડ અને ભારતના સુનામી અર્લી વોર્નિંગ સેન્ટર (ITEWC / INCOIS) અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'IMD નો પીળો (Yellow) રંગ "તાત્કાલિક બચાવ પગલાં" (Take Action) દર્શાવે છે અને INCOIS ચેન્નાઈમાં છે',
+                'IMD ના ૪ કોડ: લીલો (સામાન્ય), પીળો (Be Updated/Watch), નારંગી (Be Prepared/Warning), લાલ (Take Action); અને ૨૪×૭ સુનામી ચેતવણી આપતું INCOIS હૈદરાબાદમાં આવેલું છે',
+                'ભારતમાં સુનામી ચેતવણી માત્ર CWC દિલ્હી દ્વારા જ અપાય છે',
+                'IMD નો નારંગી (Orange) કોડ કોઈ ચેતવણી ન હોવાનું દર્શાવે છે',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'IMD રંગ કોડમાં Green = No Warning, Yellow = Be Updated, Orange = Be Prepared અને Red = Take Action દર્શાવે છે. પૃથ્વી વિજ્ઞાન મંત્રાલય હેઠળનું INCOIS (ITEWC) હૈદરાબાદથી ૨૪×૭ સુનામી ચેતવણી આપે છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_9',
+              question: 'પર્યાવરણ-આધારિત આપત્તિઓ અને તેમની નોડલ એજન્સીઓ (GSI, CWC, HAP, GLOF) અંગે નીચેનામાંથી કઈ જોડ સંપૂર્ણપણે સાચી છે?',
+              options: [
+                'ભૂસ્ખલન નોડલ એજન્સી: ISRO; પૂર નોડલ એજન્સી: SEBI',
+                'ભારતનો પ્રથમ શહેરી હીટ એક્શન પ્લાન (HAP, 2013) શિમલામાં શરૂ થયો હતો',
+                'ભૂસ્ખલન (Landslides): GSI નોડલ; પૂર (Floods): CWC નોડલ; દક્ષિણ એશિયાનો પ્રથમ શહેરી Heat Action Plan: અમદાવાદ (૨૦૧૩); અને હિમસરોવર તૂટવાથી આવતું પૂર: GLOF (દા.ત. ચમોલી ૨૦૨૧ / સિક્કિમ ૨૦૨૩)',
+                'GLOF નો અર્થ સમુદ્રમાં તેલ ઢોળાવું એવો થાય છે',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'ભારતમાં ભૂસ્ખલન માટે Geological Survey of India (GSI) અને પૂર માટે Central Water Commission (CWC) નોડલ એજન્સી છે. મે ૨૦૧૦ ની ભીષણ ગરમી બાદ ૨૦૧૩ માં અમદાવાદે દક્ષિણ એશિયાનો પ્રથમ HAP લોન્ચ કર્યો.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_10',
+              question: 'ભારતની ઔદ્યોગિક-પર્યાવરણીય દુર્ઘટનાઓ અને તેમાંથી ઘડાયેલા કાયદાઓ અંગે નીચેનામાંથી કયું વિધાન સાચું છે?',
+              options: [
+                'ડિસેમ્બર ૧૯૮૪ ની ભોપાલ ગેસ દુર્ઘટના (Methyl Isocyanate - MIC) બાદ EPA (1986) અને Public Liability Insurance Act (1991) ઘડાયા; જ્યારે ૧૧ ઓગસ્ટ ૧૯૭૯ ના રોજ મોરબી મચ્છુ-૨ બંધ હોનારત સર્જાઈ હતી',
+                'ભોપાલ દુર્ઘટનામાં ઓક્સિજન ગેસ લીક થયો હતો',
+                'મોરબી મચ્છુ-૨ હોનારત વર્ષ ૨૦૦૫ માં થઈ હતી',
+                '૨૦૨૦ ની વિઝાગ (LG Polymers) દુર્ઘટના માત્ર ભૂકંપને કારણે બની હતી',
+              ],
+              correctOptionIndex: 0,
+              explanation: '૨–૩ ડિસેમ્બર ૧૯૮૪ ની ભોપાલ MIC દુર્ઘટના બાદ Environment Protection Act 1986 અને PLIA 1991 ઘડાયા. ગુજરાતમાં ૧૧ ઓગસ્ટ ૧૯૭૯ ના રોજ મચ્છુ-૨ બંધ તૂટવાથી મોરબી હોનારત અને ૨૦૨૦ માં વિઝાગ ખાતે સ્ટાઇરીન ગેસ ગળતર થયું.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_11',
+              question: 'આપત્તિ જોખમ ઘટાડા માટેનું વૈશ્વિક માળખું "Sendai Framework for Disaster Risk Reduction (2015–2030)" અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'તે પેરિસ ક્લાઇમેટ કરારનો માત્ર જળ-સંરક્ષણ ભાગ છે',
+                'તેમાં કુલ ૨ પ્રાથમિકતાઓ અને ૧૫ વૈશ્વિક લક્ષ્યાંકો છે',
+                'તે ૨૦૩૦ પછી શરૂ થવાનું છે અને જૂના માળખાનું નામ ક્યોટો હતું',
+                'તે Hyogo Framework (2005–2015) નું અનુગામી છે; જેમાં "Build Back Better" સહિત ૪ પ્રાથમિકતાઓ અને ૨૦૩૦ સુધીમાં મૃત્યુ-નુકસાન ઘટાડવાના ૭ વૈશ્વિક લક્ષ્યાંકો (A–G) છે',
+              ],
+              correctOptionIndex: 3,
+              explanation: '૨૦૧૫ માં જાપાનના સેન્ડાઈ ખાતે અપનાવાયેલ Sendai Framework (2015–2030) Hyogo નું સ્થાન લે છે; તેની ૪ પ્રાથમિકતાઓ (જોખમ સમજ, શાસન, રોકાણ, પૂર્વતૈયારી & Build Back Better) અને ૭ લક્ષ્યાંકો (Targets A–G) છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+            McqModel(
+              id: 'sec10_mcq_dm_12',
+              question: 'CDRI (Coalition for Disaster Resilient Infrastructure), સુભાષચંદ્ર બોઝ આપદા પ્રબંધન પુરસ્કાર અને આંતરરાષ્ટ્રીય DRR દિવસ અંગે કયું વિધાન સાચું છે?',
+              options: [
+                'CDRI નું મુખ્ય મથક જીનિવામાં છે અને IDDRR ૨૨ મે ના રોજ ઉજવાય છે',
+                'CDRI ની શરૂઆત ભારતે ૨૦૧૯ માં UN ક્લાઇમેટ સમિટમાં કરી (મુખ્ય મથક: નવી દિલ્હી); સુભાષચંદ્ર બોઝ આપદા પ્રબંધન પુરસ્કાર ૨૩ જાન્યુઆરીએ જાહેર થાય છે (સંસ્થા ₹૫૧ લાખ, વ્યક્તિ ₹૫ લાખ); અને ૧૩ ઓક્ટોબર આંતરરાષ્ટ્રીય DRR દિવસ છે',
+                'સુભાષચંદ્ર બોઝ આપદા પ્રબંધન પુરસ્કાર માત્ર વિદેશી નાગરિકોને જ મળે છે',
+                'CDRI માત્ર દરિયાઈ માછીમારી સાથે સંકળાયેલી સંસ્થા છે',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'સપ્ટેમ્બર ૨૦૧૯ માં વડાપ્રધાન દ્વારા પ્રારંભાયેલ CDRI નું સચિવાલય નવી દિલ્હીમાં છે. ૨૩ જાન્યુઆરીએ સુભાષચંદ્ર બોઝ પુરસ્કાર (₹૫૧ લાખ સંસ્થા, ₹૫ લાખ વ્યક્તિ) જાહેર થાય છે અને ૧૩ ઓક્ટોબર IDDRR છે.',
+              sourceVideoTitle: 'Disaster Management and Environment-related Issues (NDMA/GSDMA)',
+            ),
+          ],
+        ),
       ],
     ),
   ];

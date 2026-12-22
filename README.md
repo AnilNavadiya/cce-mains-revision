@@ -572,6 +572,10 @@
     📖 [GENERAL_SCIENCE_ENV_02_ENVIRONMENTAL_ISSUES_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_02_ENVIRONMENTAL_ISSUES_NOTES_GUJARATI.md)  
     *(હવાઈ પ્રદૂષણ: EPA 1986, Air Act 1981/1987 [ધ્વનિ], ESP 99%+ PM, સ્ક્રબર SO₂, કેટાલિટિક કન્વર્ટર [Pt-Pd-Rh + Unleaded Petrol], PM₂.₅ ≤2.5 µm, દિલ્હી CNG 2002, BS-VI 1 Apr 2020, CPCB AQI [8 પ્રદૂષક, 6 શ્રેણી]; જળ: Water Act 1974 [CPCB], 0.1% અશુદ્ધિ, BOD વિ. DO, આલ્ગલ બ્લૂમ & યુટ્રોફિકેશન, જૈવવિશાલન [DDT 0.003 ppb → 25 ppm], FOAM Arcata Marsh & EcoSan; કચરો: Ahmed Khan Polyblend + Bitumen 3x, Single-Use Plastic Ban 1 Jul 2022, રમેશ ચંદ્ર ડાગર Organic Farming, 500m પરમાણુ કચરો; GHGs [CO₂ 60%, CH₄ 20%, CFC 14%, N₂O 6%], -18°C vs +15°C; ઓઝોન: Dobson Units, UV-B Snow Blindness, Montreal 1987/89 & Kigali 2016 HFCs; જન-આંદોલન: અમૃતા દેવી બિશ્નોઈ 1731 [ખેજડી 363], ચિપકો 1974, JFM 1980s, વન નીતિ 1988 33%/67%)*
 
+18. **પર્યાવરણ & આપત્તિ વ્યવસ્થાપન ૦૩ : આપત્તિ વ્યવસ્થાપન અને પર્યાવરણ-સંબંધિત મુદ્દાઓ (Disaster Management & Environment-Related Issues):**  
+    📖 [GENERAL_SCIENCE_ENV_03_DISASTER_MANAGEMENT_NOTES_GUJARATI.md](./notes/science_notes/GENERAL_SCIENCE_ENV_03_DISASTER_MANAGEMENT_NOTES_GUJARATI.md)  
+    *(Risk = Hazard × Vulnerability × Exposure / Capacity; આપત્તિ ચક્ર [પૂર્વ-દરમિયાન-બાદ]; GSDMA 8 Feb 2001 & Gujarat DM Act 2003 [ભારતમાં પ્રથમ]; DM Act 2005 [NDMA PM+9, NEC ગૃહ સચિવ, SDMA CM, SEC મુખ્ય સચિવ, DDMA કલેક્ટર+જિ.પં.પ્રમુખ, NDRF, NIDM] & Amendment Act 2025 [UDMA, NCMC વૈધાનિક, ડેટાબેઝ]; 15મું નાણાપંચ SDRMF 75:25 / 90:10; BIS ભૂકંપ ઝોન V [કચ્છ]-IV-III-II, IMD કોડ [Green-Yellow-Orange-Red], INCOIS સુનામી હૈદરાબાદ, GSI-CWC; GLOFs, અમદાવાદ HAP 2013, ભોપાલ MIC 1984, મોરબી 1979; Sendai Framework 2015–2030 [4 પ્રાથમિકતા Build Back Better & 7 લક્ષ્યાંકો], CDRI 2019 દિલ્હી, સુભાષચંદ્ર બોઝ પુરસ્કાર 23 Jan [₹51L/₹5L], IDDRR 13 Oct)*
+
 ---
 
 ## 🚀 GitHub પર પુશ કરવા અને Web લાઈવ કરવાની રીત (How to Push & Go Live)
