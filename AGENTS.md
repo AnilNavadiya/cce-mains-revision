@@ -51,6 +51,27 @@ All factual data, figures, dates, names, geographic coordinates, administrative 
 
 ---
 
+### 📋 Pillar 3: Strict Official Group-B Mains Syllabus Scope (`GSSSB Adv. No. 378/202526`) & Mandated Exam Sources
+
+All future notes, MCQs, micro-syllabus updates, and study material additions MUST strictly adhere to the official **GSSSB Advertisement No. `378/202526` (`તારીખ: ૦૫/૧૨/૨૦૨૬`) — સ્પર્ધાત્મક કસોટીનો તબક્કો-૨: ગ્રુપ–B મુખ્ય પરીક્ષા (`MCQ Based`, `200 Marks`, `120 Minutes`, `1/4 Negative Marking`, Pro-rata rule, Gujarati & English medium; Prelims likely `January 2027`)** documented in [`notes/OFFICIAL_SYLLABUS_378_202526.md`](./notes/OFFICIAL_SYLLABUS_378_202526.md).
+
+#### Mandated Official Exam Preparation Sources (From Syllabus Page 6):
+1. **Subjects `1` to `10` (Core Subject Sources — સૂચના ૧):**
+   - **ગુજરાત રાજ્ય શાળા પાઠ્યપુસ્તક મંડળ (`GCERT` / GSSTB)**
+   - **`NCERT`** *(National Council of Educational Research and Training)*
+   - **`IGNOU`** *(Indira Gandhi National Open University)*
+   - **`BAOU`** *(Dr. Babasaheb Ambedkar Open University, Gujarat)*
+   - **ગુજરાત સરકારના માહિતી નિયામકશ્રીની કચેરી (`Directorate of Information, Govt. of Gujarat`)** દ્વારા પ્રકાશિત પુસ્તકો અને અભ્યાસસામગ્રી.
+2. **Subject `5` (`Government Schemes — 30 Marks`) & Subject `6` (`Regional, National & International Important Events / Current Affairs — 30 Marks` — સૂચના ૨):**
+   - **પ્રેસ ઇન્ફોર્મેશન બ્યુરો (`PIB` — `pib.gov.in`)**, ભારત સરકાર
+   - **રાજ્ય સરકારશ્રીના સામાન્ય વહીવટ વિભાગ (`GAD`) દ્વારા બહાર પાડવામાં આવેલ `વિકાસ વિવરણ`ની અદ્યતન આવૃત્તિ**
+   - **ગુજરાત સરકારના માહિતી નિયામકશ્રીની કચેરી (`Directorate of Information` — `ગુજરાત પાક્ષિક`, વગેરે)** દ્વારા પ્રકાશિત પુસ્તકો અને માહિતીપ્રદ સાહિત્ય.
+
+#### Strict Scope Enforcement Rule:
+- **Syllabus-Only Additions:** Do NOT add off-syllabus topics, random subjects, or unrequested chapters outside the **10 Sections and exact enumerated sub-topics** in [`notes/OFFICIAL_SYLLABUS_378_202526.md`](./notes/OFFICIAL_SYLLABUS_378_202526.md) (e.g., for Section 10: ONLY Science `1–14`, Environment `1–3`, IT `1–2`).
+
+---
+
 ## 🚫 Prohibited Practices & Quality Safeguards:
 - **No Missed Video Content:** Do not skip or summarize away important lecture points, examples, or flowcharts presented in the video.
 - **Correction of Verbal Slips:** If a video lecture contains an accidental slip of the tongue or outdated figure, correct it in the notes while providing both the explanation and the authentic GCERT/Govt citation.
