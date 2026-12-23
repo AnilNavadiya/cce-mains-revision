@@ -138,6 +138,10 @@
    📖 [ECONOMICS_02_DEMAND_SUPPLY_MONEY_INFLATION_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_02_DEMAND_SUPPLY_MONEY_INFLATION_NOTES_GUJARATI.md)  
    *(માંગના નિયમ [માર્શલ 1890], ગિફન-વેબ્લેન અપવાદો, વિસ્તરણ-સંકોચન વિ. વધારો-ઘટાડો, મૂલ્ય-આવક-પ્રતિમૂલ્ય સાપેક્ષતા [Ep, Ey, Exy]; જથ્થો વિ. પુરવઠો, પુરવઠાનો નિયમ & સાપેક્ષતા, માર્શલ કાતર ઉપમા, Price Ceiling/Floor; સાટા પદ્ધતિ, નાણાંના ૫ કાર્યો, ફિયાટ-કાયદેસર નાણું, ગ્રેસમનો નિયમ, ફિશર MV=PT, RBI નાણાંના માપ M0-M1-M2-M3-M4; ફુગાવો [લર્નર-કેઇન્સ-પિગુ], Demand-Pull vs Cost-Push, Stagflation-Disinflation-Deflation, ફિલિપ્સ વક્ર, દેવાદાર-લેણદાર અસર, CPI [2012 & PIB 2026 નવું 2024=100], WPI [2011–12 & 2022–23=100 + PPI], ઉર્જિત પટેલ 4% ± 2% & નિયંત્રણ ઉપાયો)*
 
+3. **અર્થશાસ્ત્ર ૦૩ : આવક અને ખર્ચના ખ્યાલો (Cost of Production and Concepts of Revenue):**  
+   📖 [ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md)  
+   *(વાસ્તવિક, વૈકલ્પિક, નાણાકીય, સ્પષ્ટ-અસ્પષ્ટ, સામાજિક & ડૂબેલું ખર્ચ; ટૂંકા ગાળાના ૭ ખર્ચ [TFC, TVC, TC, AFC લંબચોરસ અતિવલય, AVC, AC, MC]; MC-AC-AVC સંબંધ; LAC એન્વેલપ વક્ર; TR, AR (=P), MR; પૂર્ણ હરીફાઈ [AR=MR] વિ. અપૂર્ણ હરીફાઈ [AR>MR]; સમતુલા [MC=MR], Break-Even [TR=TC] & Shut-Down Point [P=AVC])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
