@@ -126,6 +126,16 @@
 
 ---
 
+## 📈 વિભાગ ૨: ભારતીય અર્થતંત્ર, રાજ્યનું અર્થતંત્ર અને નીતિ આયોગ (Economics — ૨૦ ગુણ, જા.ક્ર. ૩૭૮/૨૦૨૫૨૬)
+> **માસ્ટર નોટ્સ ફોલ્ડર:** [`./notes/economics_notes/`](./notes/economics_notes/)  
+> **પ્રમાણિત સ્ત્રોત:** `GCERT` (ધો. ૧૧–૧૨ અર્થશાસ્ત્ર), `NCERT`, `IGNOU`, `BAOU` & માહિતી નિયામકશ્રી
+
+1. **અર્થશાસ્ત્ર ૦૧ : અર્થશાસ્ત્રના મૂળભૂત ખ્યાલો અને સંકલ્પનાઓ (Fundamental Concepts and Terminologies of Economics):**  
+   📖 [ECONOMICS_01_FUNDAMENTAL_CONCEPTS_TERMINOLOGIES_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_01_FUNDAMENTAL_CONCEPTS_TERMINOLOGIES_NOTES_GUJARATI.md)  
+   *(વ્યુત્પત્તિ: કૌટિલ્ય 'અર્થશાસ્ત્ર', ગ્રીક Oikonomia; ૪ વ્યાખ્યાઓ [એડમ સ્મિથ 1776 સંપત્તિ, માર્શલ 1890 કલ્યાણ, રોબિન્સ 1932 અછત-પસંદગી, સેમ્યુઅલસન 1948 વિકાસ-૩ કેન્દ્રીય સમસ્યાઓ]; રેગ્નર ફ્રિશ 1933 Micro vs Macro & કેઇન્સ 1936; આર્થિક વિ. બિનઆર્થિક; કિંમત વિ. મૂલ્ય [હીરા-પાણી વિરોધાભાસ]; વસ્તુઓ [સર્વસુલભ-આર્થિક, ખાનગી-જાહેર, ટકાઉ-નાશવંત, અંતિમ-મધ્યવર્તી, સામાન્ય-ગિફન]; સંપત્તિ ૪ લક્ષણો & કલ્યાણ; ઉત્પાદનના ૪ સાધનો [જમીન-ભાડું, શ્રમ-વેતન, મૂડી-વ્યાજ, નિયોજક-નફો]; Opportunity Cost & PPC નવોત્તલ; વ્યાપાર ચક્ર ૪ તબક્કા [તેજી-ઓટ-મંદી-સુધારણા]; મૂડીવાદી-સમાજવાદી-મિશ્ર અર્થતંત્ર; Stock vs Flow; Circular Flow; વૃદ્ધિ વિ. વિકાસ; Transfer Payment & ઘસારો)*
+
+---
+
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
 > **માસ્ટર નોટ્સ ફોલ્ડર:** [`./notes/public_admin_notes/`](./notes/public_admin_notes/)  
 > **વિડિયો લેક્ચર સ્ત્રોત:** હેમંત શાહ સર (LearningPocket GPSC)
