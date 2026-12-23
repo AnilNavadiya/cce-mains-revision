@@ -134,6 +134,10 @@
    📖 [ECONOMICS_01_FUNDAMENTAL_CONCEPTS_TERMINOLOGIES_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_01_FUNDAMENTAL_CONCEPTS_TERMINOLOGIES_NOTES_GUJARATI.md)  
    *(વ્યુત્પત્તિ: કૌટિલ્ય 'અર્થશાસ્ત્ર', ગ્રીક Oikonomia; ૪ વ્યાખ્યાઓ [એડમ સ્મિથ 1776 સંપત્તિ, માર્શલ 1890 કલ્યાણ, રોબિન્સ 1932 અછત-પસંદગી, સેમ્યુઅલસન 1948 વિકાસ-૩ કેન્દ્રીય સમસ્યાઓ]; રેગ્નર ફ્રિશ 1933 Micro vs Macro & કેઇન્સ 1936; આર્થિક વિ. બિનઆર્થિક; કિંમત વિ. મૂલ્ય [હીરા-પાણી વિરોધાભાસ]; વસ્તુઓ [સર્વસુલભ-આર્થિક, ખાનગી-જાહેર, ટકાઉ-નાશવંત, અંતિમ-મધ્યવર્તી, સામાન્ય-ગિફન]; સંપત્તિ ૪ લક્ષણો & કલ્યાણ; ઉત્પાદનના ૪ સાધનો [જમીન-ભાડું, શ્રમ-વેતન, મૂડી-વ્યાજ, નિયોજક-નફો]; Opportunity Cost & PPC નવોત્તલ; વ્યાપાર ચક્ર ૪ તબક્કા [તેજી-ઓટ-મંદી-સુધારણા]; મૂડીવાદી-સમાજવાદી-મિશ્ર અર્થતંત્ર; Stock vs Flow; Circular Flow; વૃદ્ધિ વિ. વિકાસ; Transfer Payment & ઘસારો)*
 
+2. **અર્થશાસ્ત્ર ૦૨ : માંગ અને પુરવઠો, નાણું અને ફુગાવો (Demand and Supply, Money and Inflation):**  
+   📖 [ECONOMICS_02_DEMAND_SUPPLY_MONEY_INFLATION_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_02_DEMAND_SUPPLY_MONEY_INFLATION_NOTES_GUJARATI.md)  
+   *(માંગના નિયમ [માર્શલ 1890], ગિફન-વેબ્લેન અપવાદો, વિસ્તરણ-સંકોચન વિ. વધારો-ઘટાડો, મૂલ્ય-આવક-પ્રતિમૂલ્ય સાપેક્ષતા [Ep, Ey, Exy]; જથ્થો વિ. પુરવઠો, પુરવઠાનો નિયમ & સાપેક્ષતા, માર્શલ કાતર ઉપમા, Price Ceiling/Floor; સાટા પદ્ધતિ, નાણાંના ૫ કાર્યો, ફિયાટ-કાયદેસર નાણું, ગ્રેસમનો નિયમ, ફિશર MV=PT, RBI નાણાંના માપ M0-M1-M2-M3-M4; ફુગાવો [લર્નર-કેઇન્સ-પિગુ], Demand-Pull vs Cost-Push, Stagflation-Disinflation-Deflation, ફિલિપ્સ વક્ર, દેવાદાર-લેણદાર અસર, CPI [2012 & PIB 2026 નવું 2024=100], WPI [2011–12 & 2022–23=100 + PPI], ઉર્જિત પટેલ 4% ± 2% & નિયંત્રણ ઉપાયો)*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
