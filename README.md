@@ -146,6 +146,10 @@
    📖 [ECONOMICS_04_MARKET_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_04_MARKET_NOTES_GUJARATI.md)  
    *(બજારના ૫ ઘટકો; સ્થળ, જથ્થો, સમય [માર્શલ: Market Period Es=0, ટૂંકો, લાંબો, Secular] & હરીફાઈ મુજબ વર્ગીકરણ; પૂર્ણ હરીફાઈ [૬ લક્ષણો, Price Taker, AR=MR=P, લાંબા ગાળે સામાન્ય નફો]; ઈજારો [Price Maker, Exy≈0, કિંમત ભેદભાવ પિગુ ૩ ડિગ્રી], Monopsony & Bilateral Monopoly; ઈજારાયુક્ત હરીફાઈ [Chamberlin 1933 — વસ્તુ વિભેદીકરણ, વેચાણ ખર્ચ, Excess Capacity]; અલ્પહસ્તક ઈજારો [પરસ્પરાવલંબન, Paul Sweezy 1939 Kinked Demand Curve કિંમત જડતા, Cartel OPEC, Duopoly Cournot])*
 
+5. **અર્થશાસ્ત્ર ૦૫ : ભારતીય અર્થતંત્ર (Indian Economy):**  
+   📖 [ECONOMICS_05_INDIAN_ECONOMY_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_05_INDIAN_ECONOMY_NOTES_GUJARATI.md)  
+   *(પ્રાચીન ભારત થી બ્રિટિશ વસાહતી શોષણ [De-industrialization, દાદાભાઈ નવરોજી 1867–68 ₹20, VKRV Rao, રેલવે 1853, સુએઝ નહેર 1869, TISCO 1907, 1921 Great Divide, RBI 1935]; વિકાસશીલ લક્ષણો & મિશ્ર અર્થતંત્ર [IPR 1956 Schedules A/B/C]; આયોજન ઇતિહાસ [વિશ્વેશ્વરૈયા 1934, બોમ્બે પ્લાન 1944, આયોજન પંચ 1950, NDC 1952, ૧–૧૨ પંચવર્ષીય યોજનાઓ, હેરોડ-ડોમર, મહાલનોબિસ, યોજના અવકાશ, ગાડગિલ ફોર્મ્યુલા, Garibi Hatao, રોલિંગ પ્લાન, નીતિ આયોગ 2015]; GVA માળખું [Primary ~17–18%, Secondary ~27–29%, Services ~53–55%], PPP 3rd & 2022–23 GDP આધાર વર્ષ PIB 2026)*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
