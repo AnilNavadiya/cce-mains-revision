@@ -14,3 +14,6 @@
 
 3. [ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md](./ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md)  
    - **સત્તાવાર મુદ્દો ૩ (`sec2_top0_3`):** આવક અને ખર્ચના ખ્યાલો (`Cost of Production and Concepts of Revenue`) — વાસ્તવિક (`Real`), વૈકલ્પિક (`Opportunity`), નાણાકીય (`Money`), સ્પષ્ટ (`Explicit`), અસ્પષ્ટ (`Implicit`), સામાજિક (`Social`) અને ડૂબેલું (`Sunk`) ખર્ચ; ટૂંકા ગાળાના `૭` ખર્ચ (`TFC, TVC, TC, AFC [Rectangular Hyperbola], AVC, AC, MC`), `MC-AC-AVC` સંબંધ, લાંબા ગાળાનો એન્વેલપ વક્ર (`LAC`); `TR, AR (=P), MR`, પૂર્ણ હરીફાઈ (`AR=MR`) વિ. અપૂર્ણ હરીફાઈ (`AR>MR`), પેઢીની સમતુલા (`MC=MR`), `Break-Even (TR=TC)` & `Shut-Down Point (P=AVC)`.
+
+4. [ECONOMICS_04_MARKET_NOTES_GUJARATI.md](./ECONOMICS_04_MARKET_NOTES_GUJARATI.md)  
+   - **સત્તાવાર મુદ્દો ૪ (`sec2_top0_4`):** બજાર (`Market`) — બજારના `૫` ઘટકો; સ્થળ-જથ્થા-સમય (`માર્શલ: Market Period Es=0, ટૂંકો, લાંબો, Secular`) & હરીફાઈ મુજબ વર્ગીકરણ; પૂર્ણ હરીફાઈ (`Price Taker`, `AR=MR=P`, લાંબા ગાળે સામાન્ય નફો); ઈજારો (`Price Maker`, `Exy≈0`, `A. C. Pigou` કિંમત ભેદભાવની `૩` ડિગ્રી), `Monopsony` & `Bilateral Monopoly`; ઈજારાયુક્ત હરીફાઈ (`Edward Chamberlin 1933` — વસ્તુ વિભેદીકરણ, વેચાણ ખર્ચ, `Excess Capacity`); અલ્પહસ્તક ઈજારો (પરસ્પરાવલંબન, `Paul Sweezy 1939 Kinked Demand Curve` & કિંમત જડતા, કાર્ટેલ `OPEC`, દ્વિહસ્તક `Cournot 1838`).

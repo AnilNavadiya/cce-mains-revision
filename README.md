@@ -142,6 +142,10 @@
    📖 [ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_03_COST_OF_PRODUCTION_REVENUE_NOTES_GUJARATI.md)  
    *(વાસ્તવિક, વૈકલ્પિક, નાણાકીય, સ્પષ્ટ-અસ્પષ્ટ, સામાજિક & ડૂબેલું ખર્ચ; ટૂંકા ગાળાના ૭ ખર્ચ [TFC, TVC, TC, AFC લંબચોરસ અતિવલય, AVC, AC, MC]; MC-AC-AVC સંબંધ; LAC એન્વેલપ વક્ર; TR, AR (=P), MR; પૂર્ણ હરીફાઈ [AR=MR] વિ. અપૂર્ણ હરીફાઈ [AR>MR]; સમતુલા [MC=MR], Break-Even [TR=TC] & Shut-Down Point [P=AVC])*
 
+4. **અર્થશાસ્ત્ર ૦૪ : બજાર (Market):**  
+   📖 [ECONOMICS_04_MARKET_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_04_MARKET_NOTES_GUJARATI.md)  
+   *(બજારના ૫ ઘટકો; સ્થળ, જથ્થો, સમય [માર્શલ: Market Period Es=0, ટૂંકો, લાંબો, Secular] & હરીફાઈ મુજબ વર્ગીકરણ; પૂર્ણ હરીફાઈ [૬ લક્ષણો, Price Taker, AR=MR=P, લાંબા ગાળે સામાન્ય નફો]; ઈજારો [Price Maker, Exy≈0, કિંમત ભેદભાવ પિગુ ૩ ડિગ્રી], Monopsony & Bilateral Monopoly; ઈજારાયુક્ત હરીફાઈ [Chamberlin 1933 — વસ્તુ વિભેદીકરણ, વેચાણ ખર્ચ, Excess Capacity]; અલ્પહસ્તક ઈજારો [પરસ્પરાવલંબન, Paul Sweezy 1939 Kinked Demand Curve કિંમત જડતા, Cartel OPEC, Duopoly Cournot])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
