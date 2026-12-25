@@ -7,7 +7,7 @@
 | ક્રમ | વિષય (Subject) | ડિરેક્ટરી (Directory) | ફાઇલોની સંખ્યા | મુખ્ય અનુક્રમણિકા (Subject Index) |
 |---|---|---|---|---|
 | **૧** | **ભારતીય રાજ્યવ્યવસ્થા અને બંધારણ** *(Polity - ૨૦ ગુણ)* | [`polity_notes/`](./polity_notes/) | **૪૦** નોટ્સ + `README.md` | [polity_notes/README.md](./polity_notes/README.md) |
-| **૨** | **ભારતીય અર્થતંત્ર, રાજ્યનું અર્થતંત્ર અને નીતિ આયોગ** *(Economics - ૨૦ ગુણ)* | [`economics_notes/`](./economics_notes/) | **૭** નોટ્સ + `README.md` | [economics_notes/README.md](./economics_notes/README.md) |
+| **૨** | **ભારતીય અર્થતંત્ર, રાજ્યનું અર્થતંત્ર અને નીતિ આયોગ** *(Economics - ૨૦ ગુણ)* | [`economics_notes/`](./economics_notes/) | **૮** નોટ્સ + `README.md` | [economics_notes/README.md](./economics_notes/README.md) |
 | **૩** | **જાહેર વહીવટ અને શાસન** *(Public Admin - ૨૦ ગુણ)* | [`public_admin_notes/`](./public_admin_notes/) | **૬** નોટ્સ + `README.md` | [public_admin_notes/README.md](./public_admin_notes/README.md) |
 | **૪** | **જાહેર સેવામાં શિસ્ત અને નૈતિકતા** *(Ethics - ૧૦ ગુણ)* | [`ethics_notes/`](./ethics_notes/) | **૫** નોટ્સ + `README.md` | [ethics_notes/README.md](./ethics_notes/README.md) |
 | **૫** | **ગુજરાતનો ઇતિહાસ** *(Gujarat History - ૧૦ ગુણ)* | [`gujarat_history_notes/`](./gujarat_history_notes/) | **૩૭** નોટ્સ (`૦૧–૩૭`) | — *(પોતાની ફાઇલો નીચે યાદીમાં)* |

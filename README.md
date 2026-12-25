@@ -158,6 +158,10 @@
    📖 [ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md)  
    *(માર્શલ-ફિશર-પિગુ વ્યાખ્યાઓ, કુઝનેટ્સ, GDP/NDP/GNP/NNP_FC, NFIA, NIT, Basic Price; ૩ પદ્ધતિઓ [ઉત્પાદન-મૂલ્યવૃદ્ધિ, આવક, ખર્ચ C+I+G+X-M], બેવડી ગણતરી [Double Counting], Transfer Payments vs Imputed Rent; Nominal vs Real GDP, GDP Deflator, PI/DPI/PCI, Green GDP, Externalities; રાષ્ટ્રીય આવક સમિતિ 1949 મહાલનોબિસ, CSO 1951 -> NSO 2019 MoSPI & ૨૭ ફેબ્રુ. ૨૦૨૬ નવું 2022–23 આધાર વર્ષ PIB)*
 
+8. **અર્થશાસ્ત્ર ૦૮ : અંદાજપત્ર — ભારત અને ગુજરાત (Budget: India & Gujarat):**  
+   📖 [ECONOMICS_08_BUDGET_INDIA_AND_GUJARAT_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_08_BUDGET_INDIA_AND_GUJARAT_NOTES_GUJARATI.md)  
+   *(બંધારણ અનુ. 112 & 202, 266(1) સંચિત, 266(2) લોક લેખા, 267 આકસ્મિક, Money Bill 110/199; ૧ ફેબ્રુઆરી & રેલવે બજેટ મર્જર [દેબરોય 2017], ZBB-જેન્ડર-આઉટકમ બજેટ; મહેસૂલી વિ. મૂડી & ૫ ખાધો [Revenue, Effective Revenue, Fiscal, Primary Deficit]; કેન્દ્રીય બજેટ 2026–27 [₹53.5 લાખ Cr, 4.3% GDP ખાધ, ₹12.2 લાખ Cr Capex, ૧૬મું નાણાપંચ 41%]; ગુજરાત બજેટ 2026–27 [કનુભાઈ દેસાઈ, ₹4,08,053 Cr, ₹25,587 Cr મહેસૂલી પુરાંત, 2.0% GSDP ખાધ, ₹1,07,160 Cr મૂડી ખર્ચ, 6 હબ, 2030 CWG])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
