@@ -166,6 +166,10 @@
    📖 [ECONOMICS_09_BANKING_AND_MONETARY_POLICY_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_09_BANKING_AND_MONETARY_POLICY_NOTES_GUJARATI.md)  
    *(SBI 1955 ગોરવાલા, રાષ્ટ્રીયકરણ 1969/1980, હાલ 12 PSBs, શાખ સર્જન 1/CRR, RRB 1975 [50:15:35], NABARD 1982 [શિવરામન], Payments Bank [નચિકેત મોર ₹2 લાખ, લોન નહીં], SFB 75% PSL, NPA & NARCL, DICGC ₹5 લાખ; RBI [1935 સ્થાપના, 1949 રાષ્ટ્રીયકરણ, ગવર્નર સંજય મલ્હોત્રા], MPC 6 સભ્યો; 4 ડિસે. 2026 દર [Repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%, SLR 18.00%], OMO & ગુણાત્મક સાધનો [Margin, Moral Suasion, PSL 40%])*
 
+10. **અર્થશાસ્ત્ર ૧૦ : વૃદ્ધિ અને વિકાસના નિર્દેશકો (Indicators of Growth and Development):**  
+   📖 [ECONOMICS_10_INDICATORS_GROWTH_DEVELOPMENT_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_10_INDICATORS_GROWTH_DEVELOPMENT_NOTES_GUJARATI.md)  
+   *(આર્થિક વૃદ્ધિ વિ. વિકાસ [ઉર્સુલા હિક્સ, અમર્ત્ય સેન Capability Approach]; NI & PCI મર્યાદા; PQLI [મોરિસ ડેવિડ મોરિસ 1979, 0–100, 3 ઘટકો]; HDI [UNDP 1990 મહબૂબ-ઉલ-હક & અમર્ત્ય સેન, 2010 Geometric Mean]; UNDP HDR ડિસે. 2026 [ભારત ૧૨૭મો ક્રમ, HDI 0.700 High Human Development, IHDI 0.490, GDI 0.880, GII 106th]; લોરેન્ઝ વક્ર, ગિની ગુણાંક 0–1, કુઝનેટ્સ વક્ર; NITI Aayog MPI ૧૨ નિર્દેશકો & SDG India Index [ગુજરાત Front Runner, Goal 3 ટોચ])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
