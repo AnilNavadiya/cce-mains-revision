@@ -174,6 +174,10 @@
    📖 [ECONOMICS_11_POVERTY_UNEMPLOYMENT_POPULATION_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_11_POVERTY_UNEMPLOYMENT_POPULATION_NOTES_GUJARATI.md)  
    *(નિરપેક્ષ વિ. સાપેક્ષ ગરીબી, ૫ સમિતિઓ [અલઘ 2400/2100 kcal, લકડાવાલા, તેંદુલકર 21.9%, રંગરાજન 29.5%], NITI Aayog MPI [29.17%->11.28%, 24.82 Cr બહાર]; બેરોજગારી: રાજકૃષ્ણ સમિતિ [૧૯૭૩ — ૪ માપદંડો], UPSS/CWS/CDS, Disguised [MP=0], Structural-Cyclical-Frictional, PLFS [UR 3.2%, LFPR 60.1%]; વસતી: માલ્થસ [1798 ભૌમિતિક vs ગાણિતિક], વસતી સંક્રમણ, Census 2011 [ભારત 121.09 Cr, 943, 382, 74.04% vs ગુજરાત 6.04 Cr, 919, 308, 78.03%], NFHS-5 TFR 2.0, NPP 2000 & Census 2027)*
 
+12. **અર્થશાસ્ત્ર ૧૨ : કૃષિક્ષેત્ર, ઉદ્યોગ ક્ષેત્ર અને વિદેશવેપાર (Agriculture, Industry & Foreign Trade):**  
+   📖 [ECONOMICS_12_AGRICULTURE_INDUSTRY_FOREIGN_TRADE_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_12_AGRICULTURE_INDUSTRY_FOREIGN_TRADE_NOTES_GUJARATI.md)  
+   *(જમીન સુધારા, હરિત ક્રાંતિ 1966 [બોરલોગ-સ્વામીનાથન] & શ્વેત ક્રાંતિ [કુરિયન આણંદ], CACP 22 પાક MSP [A2+FL 1.5x], શેરડી FRP [₹365/q 2026–27], e-NAM; MSME ૧ એપ્રિલ ૨૦૨૫ નવું વર્ગીકરણ [2.5/10, 25/100, 125/500 Cr], ૮ કોર ઉદ્યોગ [40.27% IIP], કંડલા એશિયાનું પ્રથમ EPZ [1965], GIFT-Dholera-Dahej, Make in India & PLI; BoT vs BoP [FDI vs FPI, Remittances >135B], Managed Floating, Devaluation vs Depreciation, FTP 2023 [2T USD 2030], ગુજરાત No. 1 નિકાસકાર [>25%] & Forex 700B+ USD)*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
