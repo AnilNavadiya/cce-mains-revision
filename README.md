@@ -162,6 +162,10 @@
    📖 [ECONOMICS_08_BUDGET_INDIA_AND_GUJARAT_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_08_BUDGET_INDIA_AND_GUJARAT_NOTES_GUJARATI.md)  
    *(બંધારણ અનુ. 112 & 202, 266(1) સંચિત, 266(2) લોક લેખા, 267 આકસ્મિક, Money Bill 110/199; ૧ ફેબ્રુઆરી & રેલવે બજેટ મર્જર [દેબરોય 2017], ZBB-જેન્ડર-આઉટકમ બજેટ; મહેસૂલી વિ. મૂડી & ૫ ખાધો [Revenue, Effective Revenue, Fiscal, Primary Deficit]; કેન્દ્રીય બજેટ 2026–27 [₹53.5 લાખ Cr, 4.3% GDP ખાધ, ₹12.2 લાખ Cr Capex, ૧૬મું નાણાપંચ 41%]; ગુજરાત બજેટ 2026–27 [કનુભાઈ દેસાઈ, ₹4,08,053 Cr, ₹25,587 Cr મહેસૂલી પુરાંત, 2.0% GSDP ખાધ, ₹1,07,160 Cr મૂડી ખર્ચ, 6 હબ, 2030 CWG])*
 
+9. **અર્થશાસ્ત્ર ૦૯ : બૅન્કિંગ અને નાણાકીય નીતિ (Banking and Monetary Policy):**  
+   📖 [ECONOMICS_09_BANKING_AND_MONETARY_POLICY_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_09_BANKING_AND_MONETARY_POLICY_NOTES_GUJARATI.md)  
+   *(SBI 1955 ગોરવાલા, રાષ્ટ્રીયકરણ 1969/1980, હાલ 12 PSBs, શાખ સર્જન 1/CRR, RRB 1975 [50:15:35], NABARD 1982 [શિવરામન], Payments Bank [નચિકેત મોર ₹2 લાખ, લોન નહીં], SFB 75% PSL, NPA & NARCL, DICGC ₹5 લાખ; RBI [1935 સ્થાપના, 1949 રાષ્ટ્રીયકરણ, ગવર્નર સંજય મલ્હોત્રા], MPC 6 સભ્યો; 4 ડિસે. 2026 દર [Repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%, SLR 18.00%], OMO & ગુણાત્મક સાધનો [Margin, Moral Suasion, PSL 40%])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
