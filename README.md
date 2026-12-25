@@ -170,6 +170,10 @@
    📖 [ECONOMICS_10_INDICATORS_GROWTH_DEVELOPMENT_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_10_INDICATORS_GROWTH_DEVELOPMENT_NOTES_GUJARATI.md)  
    *(આર્થિક વૃદ્ધિ વિ. વિકાસ [ઉર્સુલા હિક્સ, અમર્ત્ય સેન Capability Approach]; NI & PCI મર્યાદા; PQLI [મોરિસ ડેવિડ મોરિસ 1979, 0–100, 3 ઘટકો]; HDI [UNDP 1990 મહબૂબ-ઉલ-હક & અમર્ત્ય સેન, 2010 Geometric Mean]; UNDP HDR ડિસે. 2026 [ભારત ૧૨૭મો ક્રમ, HDI 0.700 High Human Development, IHDI 0.490, GDI 0.880, GII 106th]; લોરેન્ઝ વક્ર, ગિની ગુણાંક 0–1, કુઝનેટ્સ વક્ર; NITI Aayog MPI ૧૨ નિર્દેશકો & SDG India Index [ગુજરાત Front Runner, Goal 3 ટોચ])*
 
+11. **અર્થશાસ્ત્ર ૧૧ : ગરીબી, બેરોજગારી અને વસતી (Poverty, Unemployment and Population):**  
+   📖 [ECONOMICS_11_POVERTY_UNEMPLOYMENT_POPULATION_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_11_POVERTY_UNEMPLOYMENT_POPULATION_NOTES_GUJARATI.md)  
+   *(નિરપેક્ષ વિ. સાપેક્ષ ગરીબી, ૫ સમિતિઓ [અલઘ 2400/2100 kcal, લકડાવાલા, તેંદુલકર 21.9%, રંગરાજન 29.5%], NITI Aayog MPI [29.17%->11.28%, 24.82 Cr બહાર]; બેરોજગારી: રાજકૃષ્ણ સમિતિ [૧૯૭૩ — ૪ માપદંડો], UPSS/CWS/CDS, Disguised [MP=0], Structural-Cyclical-Frictional, PLFS [UR 3.2%, LFPR 60.1%]; વસતી: માલ્થસ [1798 ભૌમિતિક vs ગાણિતિક], વસતી સંક્રમણ, Census 2011 [ભારત 121.09 Cr, 943, 382, 74.04% vs ગુજરાત 6.04 Cr, 919, 308, 78.03%], NFHS-5 TFR 2.0, NPP 2000 & Census 2027)*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)
