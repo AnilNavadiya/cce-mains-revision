@@ -154,6 +154,10 @@
    📖 [ECONOMICS_06_ECONOMIC_REFORMS_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_06_ECONOMIC_REFORMS_NOTES_GUJARATI.md)  
    *(1991 BoP સંકટ [૨ અઠવાડિયાં Forex, IMF–IBRD 7 બિલિયન USD લોન], ૨૪ જુલાઈ 1991 NEP/LPG [નરસિંહ રાવ & મનમોહન સિંહ]; ઉદારીકરણ [લાઇસન્સ નાબૂદી, આરક્ષિત ૨ ઉદ્યોગો, નરસિંહમ ૧૯૯૧/૧૯૯૮, RBI Controller થી Facilitator, રૂપિયાનું ૨ તબક્કે અવમૂલ્યન, FERA 1973 -> FEMA 1999, MRTP 1969 -> Competition Act 2002 / CCI]; ખાનગીકરણ [DIPAM, ૧૪ મહારત્ન HAL સહિત]; વૈશ્વિકીકરણ [WTO 1995, આઉટસોર્સિંગ]; ૧લી/૨જી પેઢી સુધારા, GST 101st, IBC 2016, 4 લેબર કોડ, PLI & LPG મૂલ્યાંકન)*
 
+7. **અર્થશાસ્ત્ર ૦૭ : રાષ્ટ્રીય આવક (National Income):**  
+   📖 [ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md)  
+   *(માર્શલ-ફિશર-પિગુ વ્યાખ્યાઓ, કુઝનેટ્સ, GDP/NDP/GNP/NNP_FC, NFIA, NIT, Basic Price; ૩ પદ્ધતિઓ [ઉત્પાદન-મૂલ્યવૃદ્ધિ, આવક, ખર્ચ C+I+G+X-M], બેવડી ગણતરી [Double Counting], Transfer Payments vs Imputed Rent; Nominal vs Real GDP, GDP Deflator, PI/DPI/PCI, Green GDP, Externalities; રાષ્ટ્રીય આવક સમિતિ 1949 મહાલનોબિસ, CSO 1951 -> NSO 2019 MoSPI & ૨૭ ફેબ્રુ. ૨૦૨૬ નવું 2022–23 આધાર વર્ષ PIB)*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)

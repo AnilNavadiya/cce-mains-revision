@@ -23,3 +23,6 @@
 
 6. [ECONOMICS_06_ECONOMIC_REFORMS_NOTES_GUJARATI.md](./ECONOMICS_06_ECONOMIC_REFORMS_NOTES_GUJARATI.md)  
    - **સત્તાવાર મુદ્દો ૬ (`sec2_top0_6`):** આર્થિક સુધારાઓ (`Economic Reforms`) — `1991 BoP` સંકટ (`2` અઠવાડિયાં Forex), `IMF–World Bank` (`7B USD`), `૨૪ જુલાઈ 1991 NEP (LPG — નરસિંહ રાવ & મનમોહન સિંહ)`; ઉદારીકરણ (લાઇસન્સ નાબૂદી, નરસિંહમ `1991 & 1998`, `RBI Controller -> Facilitator`, રૂપિયાનું `2` તબક્કે અવમૂલ્યન, `FERA 1973 -> FEMA 1999`, `MRTP 1969 -> Competition Act 2002 / CCI`); ખાનગીકરણ (`DIPAM`, `14` મહારત્ન `HAL` સહિત); વૈશ્વિકીકરણ (`WTO 1995`, આઉટસોર્સિંગ); `GST (101st)`, `IBC (2016)`, `4` લેબર કોડ, `PLI` & `LPG` મૂલ્યાંકન.
+
+7. [ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md](./ECONOMICS_07_NATIONAL_INCOME_NOTES_GUJARATI.md)  
+   - **સત્તાવાર મુદ્દો ૭ (`sec2_top0_7`):** રાષ્ટ્રીય આવક (`National Income`) — `૩` વ્યાખ્યાઓ (માર્શલ-ફિશર-પિગુ), કુઝનેટ્સ, `GDP/NDP/GNP/NNP_FC`, `NFIA`, `NIT`, `Basic Price`; `૩` પદ્ધતિઓ (ઉત્પાદન-મૂલ્યવૃદ્ધિ, આવક, ખર્ચ `C+I+G+X-M`), `બેવડી ગણતરી (Double Counting)`, ગણાય/ન ગણાય (`Transfer Payments`, `Imputed Rent`); `Nominal vs Real GDP`, `Deflator`, `PI/DPI/PCI`, `Green GDP`, `Externalities`; રાષ્ટ્રીય આવક સમિતિ (`1949` મહાલનોબિસ), `CSO 1951 -> NSO 2019 (MoSPI)` & `૨૭ ફેબ્રુ. ૨૦૨૬` નવું `2022–23` આધાર વર્ષ (`PIB`).
