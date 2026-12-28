@@ -178,6 +178,10 @@
    📖 [ECONOMICS_12_AGRICULTURE_INDUSTRY_FOREIGN_TRADE_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_12_AGRICULTURE_INDUSTRY_FOREIGN_TRADE_NOTES_GUJARATI.md)  
    *(જમીન સુધારા, હરિત ક્રાંતિ 1966 [બોરલોગ-સ્વામીનાથન] & શ્વેત ક્રાંતિ [કુરિયન આણંદ], CACP 22 પાક MSP [A2+FL 1.5x], શેરડી FRP [₹365/q 2026–27], e-NAM; MSME ૧ એપ્રિલ ૨૦૨૫ નવું વર્ગીકરણ [2.5/10, 25/100, 125/500 Cr], ૮ કોર ઉદ્યોગ [40.27% IIP], કંડલા એશિયાનું પ્રથમ EPZ [1965], GIFT-Dholera-Dahej, Make in India & PLI; BoT vs BoP [FDI vs FPI, Remittances >135B], Managed Floating, Devaluation vs Depreciation, FTP 2023 [2T USD 2030], ગુજરાત No. 1 નિકાસકાર [>25%] & Forex 700B+ USD)*
 
+13. **અર્થશાસ્ત્ર ૧૩ : ભારતીય અર્થતંત્રમાં નૂતન પ્રશ્નો (Emerging Issues in Indian Economy):**  
+   📖 [ECONOMICS_13_EMERGING_ISSUES_INDIAN_ECONOMY_NOTES_GUJARATI.md](./notes/economics_notes/ECONOMICS_13_EMERGING_ISSUES_INDIAN_ECONOMY_NOTES_GUJARATI.md)  
+   *(સ્થળાંતર [Push vs Pull, Remittances >135B USD], શહેરીકરણ [Census Town >=5000 / >=400 / >=75% બિન-કૃષિ, Census 2011: ભારત 31.16% vs ગુજરાત 42.6%], Smart Cities 2015, AMRUT 2.0, PMAY-U, RURBAN; સામાજિક & ભૌતિક માળખું [NEP 2020, PM-JAY ₹5 લાખ, T&D Losses, DFC, E20, PM Gati Shakti, NLP]; Gig Economy [NITI Aayog 2029–30 માં 2.35 Cr, Social Security Code 2020, e-Shram]; DPI/ONDC, IndiaAI Mission, ISM [ધોલેરા Fab & સાણંદ OSAT]; & ગ્રીન અર્થતંત્ર [COP26 Panchamrit 500 GW 2030, Net Zero 2070, Green Hydrogen 5 MMT, CCTS, CBAM])*
+
 ---
 
 ## 🏛️ વિભાગ ૩: જાહેર વહીવટ અને શાસન (Public Administration & Governance - ૨૦ ગુણ)

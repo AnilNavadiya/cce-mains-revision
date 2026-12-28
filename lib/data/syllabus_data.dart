@@ -14170,6 +14170,289 @@ graph TD
           ],
         ),
         TopicModel(
+          id: 'sec2_top0_13',
+          sectionId: 2,
+          title: '૧૩. ભારતીય અર્થતંત્રમાં નૂતન પ્રશ્નો (Emerging Issues in Indian Economy)',
+          microSyllabusPoints: [
+            'સ્થળાંતર (Migration): સ્થળ આધારિત (આંતરિક Rural-to-Urban & આંતરરાષ્ટ્રીય — Remittances >135B USD) અને કારણ આધારિત (Push vs Pull પરિબળો), હકારાત્મક & નકારાત્મક અસરો (Brain Drain, Slums)',
+            'શહેરીકરણ (Urbanization): Census Town ૩ માપદંડ (>=5,000 વસતી, >=400/ચો.કિમી ગીચતા, >=75% પુરુષ બિન-કૃષિ), Census 2011 (ભારત 31.16% vs ગુજરાત 42.6%), Smart Cities (2015), AMRUT 2.0, PMAY-U & RURBAN',
+            'સામાજિક & ભૌતિક માળખું: શિક્ષણ (RTE 2009, NEP 2020), આરોગ્ય (PM-JAY ₹5 લાખ, OOPE), વીજળી (T&D Losses, DISCOM, PM Surya Ghar), રેલવે (100% વિદ્યુતીકરણ, DFC), પેટ્રોલિયમ (~85%+ આયાત, E20, PM Gati Shakti, NLP)',
+            'આધુનિક નૂતન પ્રશ્નો (NITI Aayog & PIB 2025–2026): Gig Economy (2029–30 માં 2.35 Cr, Social Security Code 2020, e-Shram), DPI/ONDC, IndiaAI Mission (₹10,372+ Cr), ISM (ધોલેરા Fab & સાણંદ OSAT) અને ગ્રીન ટ્રાન્ઝિશન (COP26 Panchamrit 500 GW 2030, Net Zero 2070, 5 MMT Green Hydrogen, CCTS & CBAM)',
+          ],
+          notes: [
+            RevisionNoteModel(
+              id: 'sec2_note_econ13_1',
+              title: '૧. સ્થળાંતર (Push vs Pull, Remittances) & શહેરીકરણ (Census Town, ભારત 31.16% vs ગુજરાત 42.6%)',
+              markdownContent: '''### 🚶‍♂️ ૧. સ્થળાંતર (`Migration`) અને શહેરીકરણ (`Urbanization` — `GCERT ધો. ૧૨, પ્ર. ૧૧`)
+
+* **સ્થળાંતરનાં પ્રકાર (`સ્થળ` & `કારણ` આધારિત):**
+  * **આંતરિક (`Internal`):** `ગામ → શહેર (Rural-to-Urban)` સૌથી મોટો આર્થિક પ્રવાહ · **આંતરરાષ્ટ્રીય (`International`):** **`Remittances` મેળવવામાં ભારત વિશ્વમાં પ્રથમ (`>135 B USD/વર્ષ`)**.
+  * **અપાકર્ષણ પરિબળો (`Push Factors`) 🔥:** મજબૂરીવશ સ્થળ છોડવું (ગ્રામ્ય બેરોજગારી, ગરીબી, જમીનવિહોણું હોવું, પૂર-દુષ્કાળ, સુવિધાઓનો અભાવ).
+  * **આકર્ષણ પરિબળો (`Pull Factors`) 🔥:** શહેરી આકર્ષણ (ઊંચાં વેતન, રોજગાર, ઉચ્ચ શિક્ષણ, આરોગ્ય, જીવનધોરણ).
+  * **અસરો:** હકારાત્મક (`Remittances`, વિદેશી હૂંડિયામણ, શ્રમ પુરવઠો) વિ. નકારાત્મક (`Slums`, **`Brain Drain`**, અસમતોલ વય/લિંગ-માળખું).
+* **`Census Town` ના `૩` ફરજિયાત માપદંડ 🔥:** (`1`) વસતી **`>= 5,000`**, (`2`) વસતી ગીચતા **`>= 400/ચો.કિમી`**, અને (`3`) પુરુષ મુખ્ય કામદારોમાંથી **`>= 75%` બિન-કૃષિ પ્રવૃત્તિમાં**.
+* **`Census 2011` & યોજનાઓ:** ભારત શહેરી વસતી **`31.16%`** (`1951`: `17.3%`) vs **ગુજરાત `42.6%`**! મુખ્ય યોજનાઓ: `Smart Cities (જૂન 2015)`, `AMRUT 2.0 (ઓક્ટોબર 2021)`, `PMAY-U 2.0` & `RURBAN`.''',
+              tags: ['Push vs Pull', 'Census Town 5000/400/75%', 'ભારત 31.16% vs ગુજરાત 42.6%'],
+            ),
+            RevisionNoteModel(
+              id: 'sec2_note_econ13_2',
+              title: '૨. સામાજિક & ભૌતિક માળખું: શિક્ષણ, આરોગ્ય, વીજળી (T&D), રેલવે (DFC) & પેટ્રોલિયમ (Gati Shakti)',
+              markdownContent: '''### 🏗️ ૨. આંતરમાળખાકીય સેવાઓ (`GCERT ધો. ૧૨, પ્ર. ૧૧` & `PIB`)
+
+* **સામાજિક માળખું (`Human Capital નિર્માણ`):**
+  * **શિક્ષણ:** `Dropout` & રોજગારક્ષમતા (`Employability`) મુખ્ય પડકારો · ઉકેલ: `RTE 2009`, **`NEP 2020` (`5+3+3+4`)**, `PM SHRI`.
+  * **આરોગ્ય:** **`Out-of-Pocket Expenditure (OOPE)`** નો ઊંચો બોજ & ગ્રામ્ય અસમાનતા · ઉકેલ: **`આયુષ્માન ભારત PM-JAY` (`₹5 લાખ/કુટુંબ`, `70+` વય વંદના)**.
+* **ભૌતિક / આર્થિક માળખું 🔥:**
+  * **વીજળી:** ઊંચું **`T&D / AT&C Losses`** (વહન-વિતરણ નુકસાન), **`DISCOMs`** ની ખોટ · સુધારા: `RDSS`, **`PM Surya Ghar` (`300 યુનિટ` સોલર)**, ગુજરાતનો **ખાવડા (કચ્છ)** વિશ્વનો સૌથી મોટો હાઇબ્રિડ રિન્યૂએબલ પાર્ક!
+  * **રેલવે:** અર્થતંત્રની જીવાદોરી — બ્રૉડ-ગેજનું **`100%` વિદ્યુતીકરણ**, **`Dedicated Freight Corridors (EDFC & WDFC)`**, વંદે ભારત.
+  * **પેટ્રોલિયમ & લોજિસ્ટિક્સ:** **`~85%+` ક્રૂડ ઓઇલ આયાત નિર્ભરતા** (`BoP` & ફુગાવા પર અસર) → **`E20` (20% ઇથેનોલ)**, **`PM Gati Shakti (2021)`** & **`National Logistics Policy (NLP 2022)`**.''',
+              tags: ['NEP 2020 & PM-JAY', 'T&D Losses & DISCOM', 'PM Gati Shakti & E20'],
+            ),
+            RevisionNoteModel(
+              id: 'sec2_note_econ13_3',
+              title: '૩. ગિગ અર્થતંત્ર (NITI Aayog 2.35 Cr), DPI / ONDC, IndiaAI & ગુજરાત સેમિકન્ડક્ટર હબ (ISM)',
+              markdownContent: '''### 💻 ૩. ગિગ અર્થતંત્ર, `DPI`, `IndiaAI Mission` & `Semiconductor` (`NITI Aayog & PIB 2025–2026`)
+
+* **ગિગ અને પ્લેટફોર્મ અર્થતંત્ર (`Gig Economy`) 🔥:**
+  * **`Code on Social Security, 2020`:** ભારતમાં **પ્રથમ વખત કાયદેસર વ્યાખ્યા** (ડિજિટલ પ્લેટફોર્મ આધારિત લવચીક શ્રમિકો).
+  * **`NITI Aayog` (*India Booming Gig and Platform Economy*):** `2020–21` (`77 લાખ` / `7.7M`) → **`2029–30` સુધીમાં `2.35 કરોડ` (`23.5M`)** સુધી પહોંચશે (`~4.1%` આજીવિકા)!
+  * **સામાજિક સુરક્ષા (`PIB`):** **`e-Shram` પોર્ટલ** નોંધણી, ID કાર્ડ અને **`AB-PMJAY` હેઠળ `₹5 લાખ` આરોગ્ય કવચ**.
+* **`DPI` (`India Stack`), `AI` & સેમિકન્ડક્ટર (`PIB`) 🔥:**
+  * **`DPI`:** `Aadhaar`, **`UPI`** (`ક્રોસ-બોર્ડર`), `Account Aggregator`, **`ONDC`**, `RBI e-Rupee (CBDC)` · પડકારો: સાયબર સુરક્ષા, `Digital Divide` & `DPDP Act 2023`.
+  * **`IndiaAI Mission` (`₹10,372+ Cr`):** સ્વદેશી `GPU` કમ્પ્યુટ, **`AIKosh`**, **`BHASHINI`** & `AI` ઓટોમેશન સામે `Reskilling`.
+  * **`India Semiconductor Mission (ISM — ₹76,000 Cr+)`:** ગુજરાતમાં **`ધોલેરા` (`Tata Electronics Fab`)** અને **`સાણંદ` (`Micron, CG-Semi, Kaynes — OSAT/ATMP`)**!''',
+              tags: ['NITI Aayog Gig 2.35 Cr', 'DPI ONDC & IndiaAI', 'ધોલેરા Fab & સાણંદ OSAT'],
+            ),
+            RevisionNoteModel(
+              id: 'sec2_note_econ13_4',
+              title: '૪. ગ્રીન ટ્રાન્ઝિશન: COP26 પંચામૃત (500 GW, Net Zero 2070), 5 MMT હાઇડ્રોજન, CCTS & CBAM',
+              markdownContent: '''### 🌱 ૪. આબોહવા પરિવર્તન, ગ્રીન અર્થતંત્ર & માળખાકીય પડકારો (`COP26 & PIB`)
+
+* **ભારતના `COP26` પંચામૃત (`Panchamrit`) સંકલ્પો 🔥:**
+  1. `2030` સુધીમાં **`500 GW`** બિન-અશ્મિભૂત ઊર્જા ક્ષમતા;
+  2. `2030` સુધીમાં કુલ ઊર્જા જરૂરિયાતના **`50%`** પુનઃપ્રાપ્ય ઊર્જામાંથી;
+  3. `2030` સુધીમાં કાર્બન ઉત્સર્જનમાં **`1 અબજ ટન`** ઘટાડો;
+  4. `2030` સુધીમાં અર્થતંત્રની કાર્બન તીવ્રતા `2005` થી **`45%` થી વધુ** ઘટાડવી;
+  5. **વર્ષ `2070` સુધીમાં `Net Zero` કાર્બન ઉત્સર્જન લક્ષ્ય** (`Viksit Bharat = 2047`!).
+* **ગ્રીન નીતિઓ & નવા પડકારો (`PIB`) 🔥:**
+  * **`National Green Hydrogen Mission`:** `2030` સુધીમાં વાર્ષિક **`5 MMT`** ઉત્પાદન ક્ષમતા (કંડલા-મુન્દ્રા હબ).
+  * **`Carbon Credit Trading Scheme (CCTS)`** (સ્વદેશી કાર્બન બજાર), **`Mission LiFE`** & `EU` નો **`CBAM` (કાર્બન બોર્ડર ટેક્સ — નિકાસ પર અસર)**.
+  * **ઉભરતા આર્થિક પ્રશ્નો:** `Jobless Growth` (રોજગારવિહીન વૃદ્ધિ), `Skill Gap`, `Circular Economy` (`Reduce–Reuse–Recycle`) & ઘરેલુ દેવા/સંપત્તિ અસમાનતા.''',
+              tags: ['COP26 Panchamrit', 'Net Zero 2070 & 5 MMT H2', 'CCTS, CBAM & Jobless Growth'],
+            ),
+          ],
+          mcqs: [
+            McqModel(
+              id: 'sec2_mcq_econ13_1',
+              question: 'ભારતની વસતી ગણતરી (Census of India) મુજબ કોઈ વિસ્તારને "Census Town" (વસતી ગણતરી નગર) જાહેર કરવા માટે નીચેનામાંથી કયો માપદંડ ખોટો છે?',
+              options: [
+                'પુરુષ મુખ્ય કામદારોમાંથી ઓછામાં ઓછા 50% બિન-કૃષિ પ્રવૃત્તિઓમાં રોકાયેલા હોવા જોઈએ',
+                'ઓછામાં ઓછી વસતી 5,000 કે તેથી વધુ હોવી જોઈએ',
+                'વસતી ગીચતા ઓછામાં ઓછી 400 વ્યક્તિ પ્રતિ ચોરસ કિમી હોવી જોઈએ',
+                'ઉપરના ત્રણેય સત્તાવાર માપદંડો એકસાથે પૂરા થવા ફરજિયાત છે',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'Census Town ના ત્રણ ફરજિયાત માપદંડો છે: (૧) વસતી >= 5,000, (૨) ગીચતા >= 400 વ્યક્તિ પ્રતિ ચો.કિમી, અને (૩) પુરુષ મુખ્ય કામદારોમાંથી ઓછામાં ઓછા 75% (50% નહીં!) બિન-કૃષિ પ્રવૃત્તિઓમાં રોકાયેલા હોવા જોઈએ.',
+              sourceVideoTitle: 'Census of India / GCERT ધો. ૧૨ પ્ર. ૧૧',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_2',
+              question: 'વસતી ગણતરી ૨૦૧૧ (Census 2011) મુજબ ભારત અને ગુજરાતમાં શહેરી વસતીની ટકાવારી અનુક્રમે કેટલી છે?',
+              options: [
+                'ભારત 27.8% અને ગુજરાત 37.4%',
+                'ભારત 35.5% અને ગુજરાત 48.2%',
+                'ભારત 31.16% (~31.2%) અને ગુજરાત 42.6%',
+                'ભારત 42.6% અને ગુજરાત 31.16%',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'Census 2011 મુજબ ભારતની શહેરી વસતી 31.16% (લગભગ 31.2%, 1951 માં 17.3%) છે, જ્યારે ગુજરાતની શહેરી વસતી 42.6% છે જે રાષ્ટ્રીય સરેરાશ કરતાં ઘણી ઊંચી છે.',
+              sourceVideoTitle: 'Census of India 2011 / GCERT ધો. ૧૨ પ્ર. ૧૧',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_3',
+              question: 'GCERT ધોરણ ૧૨ અર્થશાસ્ત્ર મુજબ નીચેનામાંથી કયા પરિબળો સ્થળાંતરના "અપાકર્ષણ પરિબળો" (Push Factors) ગણાય છે?',
+              options: [
+                'શહેરોમાં ઊંચાં વેતન અને આધુનિક આરોગ્ય સુવિધાઓ',
+                'ગ્રામ્ય બેરોજગારી, ગરીબી, જમીનવિહોણું હોવું અને પૂર-દુષ્કાળ',
+                'ઉચ્ચ જીવનધોરણ અને શ્રેષ્ઠ પરિવહન સુવિધા',
+                'ઉચ્ચ શિક્ષણ અને વ્યાપારની આકર્ષક તકો',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'જે પ્રતિકૂળ પરિસ્થિતિઓ વ્યક્તિને મજબૂરીવશ પોતાનું મૂળ વતન છોડવા ફરજ પાડે છે (બેરોજગારી, ગરીબી, દુષ્કાળ), તેને Push Factors કહેવાય છે; જ્યારે શહેરોની સુવિધાઓ/ઊંચું વેતન Pull Factors છે.',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ અર્થશાસ્ત્ર, પ્ર. ૧૧',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_4',
+              question: 'ભારતમાં સ્થળાંતર અને શહેરીકરણની નકારાત્મક અસરોમાં નીચેનામાંથી કઈ બાબતનો સમાવેશ થતો નથી?',
+              options: [
+                'શહેરોમાં ઝૂંપડપટ્ટી (Slums) અને ટ્રાફિક-પ્રદૂષણમાં વધારો',
+                'ગ્રામ્ય વિસ્તારોમાંથી યુવા અને બુદ્ધિધનનું પલાયન (Brain Drain)',
+                'શહેરી પીવાના પાણી, ગટર અને આવાસ સુવિધાઓ પર ભારણ',
+                'વતનમાં પરિવારને મોકલાતા Remittances (>135B USD/વર્ષ) અને વિદેશી હૂંડિયામણમાં વધારો',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'Remittances થી પરિવારની આવક વધવી અને દેશને વિદેશી હૂંડિયામણ મળવું (ભારત વિશ્વમાં પ્રથમ) એ સ્થળાંતરની હકારાત્મક અસર છે, નકારાત્મક નહીં.',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ પ્ર. ૧૧ / World Bank Remittances',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_5',
+              question: 'નીતિ આયોગ (NITI Aayog) ના "India Booming Gig and Platform Economy" અહેવાલ અને Code on Social Security, 2020 અંગે શું સાચું છે?',
+              options: [
+                'Code on Social Security, 2020 માં પ્રથમ વખત ગિગ-પ્લેટફોર્મ શ્રમિકની કાયદેસર વ્યાખ્યા અપાઈ; તથા 2029–30 સુધીમાં ભારતનો ગિગ વર્કફોર્સ 2.35 કરોડ (23.5M) થવાનો અંદાજ છે',
+                'ભારતમાં ગિગ શ્રમિકો માટે e-Shram અને AB-PMJAY ની કોઈ જોગવાઈ જ નથી',
+                'NITI Aayog મુજબ 2029–30 માં ગિગ વર્કફોર્સ માત્ર 5 લાખ રહેશે',
+                'ગિગ શ્રમિકો પરંપરાગત કાયમી સરકારી કર્મચારીઓ જ હોય છે',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'Code on Social Security, 2020 પ્રથમ વખત ગિગ અને પ્લેટફોર્મ શ્રમિકોને કાયદેસર વ્યાખ્યા આપે છે. NITI Aayog મુજબ 2020–21 માં 77 લાખ ગિગ વર્કર્સ 2029–30 સુધીમાં 2.35 કરોડ (આજીવિકાના ~4.1%) થશે, જેમને e-Shram અને PM-JAY (₹5 લાખ) થી આવરી લેવાયા છે.',
+              sourceVideoTitle: 'NITI Aayog / Code on Social Security 2020 / PIB',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_6',
+              question: 'National Green Hydrogen Mission હેઠળ ભારતે વર્ષ 2030 સુધીમાં વાર્ષિક કેટલી ગ્રીન હાઇડ્રોજન ઉત્પાદન ક્ષમતા વિકસાવવાનું લક્ષ્ય રાખ્યું છે?',
+              options: [
+                '2 MMT',
+                '10 MMT',
+                '5 MMT (5 Million Metric Tonnes)',
+                '20 MMT',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'National Green Hydrogen Mission નો મુખ્ય લક્ષ્યાંક વર્ષ 2030 સુધીમાં વાર્ષિક ઓછામાં ઓછી 5 MMT (5 Million Metric Tonnes) ગ્રીન હાઇડ્રોજન ઉત્પાદન ક્ષમતા હાંસલ કરવાનો છે.',
+              sourceVideoTitle: 'PIB / Ministry of New and Renewable Energy',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_7',
+              question: 'India Semiconductor Mission (ISM) હેઠળ ગુજરાતના કયા બે કેન્દ્રો પ્રમુખ સેમિકન્ડક્ટર ઉત્પાદન (Fab) અને એસેમ્બલી-ટેસ્ટિંગ (OSAT/ATMP) હબ તરીકે વિકસી રહ્યા છે?',
+              options: [
+                'જામનગર અને પોરબંદર',
+                'સુરત અને ભરૂચ',
+                'ભાવનગર અને મોરબી',
+                'ધોલેરા (Tata Electronics Fab) અને સાણંદ (Micron/CG-Semi/Kaynes OSAT-ATMP)',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'India Semiconductor Mission હેઠળ ગુજરાતમાં ધોલેરા (ભારતનો પ્રથમ કોમર્શિયલ સેમિકન્ડક્ટર ફેબ પ્લાન્ટ) અને સાણંદ (OSAT/ATMP પ્લાન્ટ્સ) અગ્રણી સેમિકન્ડક્ટર હબ બની રહ્યા છે.',
+              sourceVideoTitle: 'PIB / India Semiconductor Mission (MeitY)',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_8',
+              question: 'COP26 ખાતે જાહેર કરાયેલા ભારતના "પંચામૃત" (Panchamrit) સંકલ્પો અંગે નીચેનામાંથી કયું જોડકું ખોટું છે?',
+              options: [
+                'Net Zero કાર્બન ઉત્સર્જન લક્ષ્ય — વર્ષ 2047',
+                '2030 સુધીમાં બિન-અશ્મિભૂત (Non-Fossil) ઊર્જા ક્ષમતા — 500 GW',
+                '2030 સુધીમાં કુલ ઊર્જા જરૂરિયાતનો પુનઃપ્રાપ્ય ઊર્જા હિસ્સો — 50%',
+                '2030 સુધીમાં કાર્બન તીવ્રતા ઘટાડો (2005 ના સ્તરથી) — >45%',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'પંચામૃત સંકલ્પ મુજબ ભારતનું Net Zero કાર્બન ઉત્સર્જન લક્ષ્ય વર્ષ 2070 છે (વર્ષ 2047 વિકસિત ભારતનું લક્ષ્ય છે, Net Zero નહીં!).',
+              sourceVideoTitle: 'PIB / MoEFCC COP26 Panchamrit',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_9',
+              question: 'ભારત પોતાની ક્રૂડ ઓઇલ જરૂરિયાતનો ~85%+ હિસ્સો આયાત કરે છે; વૈશ્વિક ભાવવધારા ઉપરાંત "PM Gati Shakti" અને "National Logistics Policy (2022)" નો મુખ્ય ઉદ્દેશ્ય શો છે?',
+              options: [
+                'લોજિસ્ટિક્સ ખર્ચ વધારીને GDP ના 25% કરવો',
+                'મલ્ટિ-મોડલ કનેક્ટિવિટી દ્વારા ભારતનો લોજિસ્ટિક્સ ખર્ચ (GDP ના ~13%–14%) ઘટાડી વૈશ્વિક ધોરણ (~8%) નજીક લાવવો અને ક્રૂડ ઓઇલ-BoP દબાણ ઘટાડવું',
+                'માત્ર રેલવેનું ખાનગીકરણ કરવું',
+                'શહેરી વસતીને ફરજિયાત ગામડે મોકલવી',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'PM Gati Shakti (16 મંત્રાલયોનું ડિજિટલ સંકલન) અને National Logistics Policy (2022) મલ્ટિ-મોડલ ઇન્ફ્રાસ્ટ્રક્ચર દ્વારા ભારતનો ઊંચો લોજિસ્ટિક્સ ખર્ચ (~13-14% GDP) ઘટાડી ~8% સુધી લાવવા રચાયા છે.',
+              sourceVideoTitle: 'PIB / DPIIT PM Gati Shakti & NLP',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_10',
+              question: 'અર્થશાસ્ત્રમાં "સામાજિક માળખાગત સુવિધાઓ" (Social Infrastructure) માં મુખ્યત્વે કોનો સમાવેશ થાય છે?',
+              options: [
+                'રેલવે, બંદરો અને રાષ્ટ્રીય ધોરીમાર્ગો',
+                'વીજળી, પેટ્રોલિયમ અને કોલસો',
+                'શિક્ષણ (NEP 2020/RTE), આરોગ્ય (PM-JAY), પીવાનું પાણી અને આવાસ (Human Capital નિર્માણ)',
+                'શેરબજાર અને ટેલિકોમ ટાવર્સ',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'શિક્ષણ અને આરોગ્ય એ સામાજિક માળખાગત સુવિધાઓ છે જે માનવ મૂડી (Human Capital) નું નિર્માણ કરે છે; જ્યારે વીજળી, રેલવે અને પેટ્રોલિયમ ભૌતિક/આર્થિક માળખું ગણાય છે.',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ અર્થશાસ્ત્ર, પ્ર. ૧૧',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_11',
+              question: 'AMRUT 2.0 (ઓક્ટોબર 2021) અને પેટ્રોલમાં "E20" કાર્યક્રમ અનુક્રમે શાની સાથે સંકળાયેલા છે?',
+              options: [
+                'AMRUT 2.0 નવા એરપોર્ટ અને E20 રેલવે વિદ્યુતીકરણ',
+                'AMRUT 2.0 હાઇવે ટોલ અને E20 20% GDP ટેક્સ',
+                'AMRUT 2.0 ગ્રામ્ય ટેલિકોમ અને E20 સોલર પંપ',
+                'AMRUT 2.0 વૈધાનિક નગરોમાં ઘરે-ઘરે નળથી પાણી & સુએઝ વ્યવસ્થાપન; તથા E20 એટલે પેટ્રોલમાં 20% ઇથેનોલ મિશ્રણ',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'AMRUT 2.0 શહેરોને Water Secure (નળથી જળ & સુએઝ રિસાયક્લિંગ) બનાવે છે, જ્યારે E20 પેટ્રોલમાં 20% ઇથેનોલ મિશ્રણ કરી ક્રૂડ ઓઇલ આયાત બિલ અને કાર્બન ઉત્સર્જન ઘટાડે છે.',
+              sourceVideoTitle: 'PIB / MoHUA & MoPNG',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_12',
+              question: 'ભારતના "IndiaAI Mission" (₹10,372+ કરોડ) અને "BHASHINI / AIKosh" શા માટે મહત્ત્વપૂર્ણ છે?',
+              options: [
+                'સ્વદેશી GPU કમ્પ્યુટિંગ ક્ષમતા, ભારતીય ભાષાઓમાં AI અનુવાદ (BHASHINI) અને રાષ્ટ્રીય ડેટાસેટ પ્લેટફોર્મ (AIKosh) વિકસાવવા માટે',
+                'માત્ર વિદેશી ચલણ છાપવા માટે',
+                'માત્ર કૃષિ જમીનની ટોચમર્યાદા નક્કી કરવા માટે',
+                'રેલવેના કોલસા એન્જિન ફરી શરૂ કરવા માટે',
+              ],
+              correctOptionIndex: 0,
+              explanation: 'MeitY ના IndiaAI Mission હેઠળ ₹10,372+ કરોડના ખર્ચે સ્વદેશી GPU કમ્પ્યુટ, AIKosh ડેટાસેટ પ્લેટફોર્મ અને ભારતીય ભાષાઓ માટે BHASHINI નો વિકાસ કરવામાં આવી રહ્યો છે.',
+              sourceVideoTitle: 'PIB / MeitY IndiaAI Mission (2025–2026)',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_13',
+              question: 'વીજળી ક્ષેત્રમાં "T&D Losses" અને ભારતનું સ્વદેશી કાર્બન બજાર "Carbon Credit Trading Scheme (CCTS)" અંગે શું સાચું છે?',
+              options: [
+                'T&D Losses એટલે Tax and Duty નુકસાન અને CCTS એ ખેતી લોન યોજના છે',
+                'T&D Losses એટલે વીજળી વહન અને વિતરણ (Transmission & Distribution) માં થતું નુકસાન; તથા CCTS (Energy Conservation Amendment Act 2022) એ ઔદ્યોગિક ઉત્સર્જન ઘટાડવાનું સ્વદેશી કાર્બન માર્કેટ છે',
+                'T&D Losses માત્ર સોલર પ્લાન્ટમાં જ થાય છે અને વિશ્વમાં ક્યાંય કાર્બન ક્રેડિટ હોતી નથી',
+                'DISCOM કંપનીઓને T&D Losses થી હંમેશાં નફો થાય છે',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'વીજળી વહન-વિતરણ નુકસાન (T&D/AT&C Losses) થી DISCOMs ને મોટી ખોટ જાય છે. જ્યારે CCTS ભારતનું ઘરેલુ કાર્બન ક્રેડિટ ટ્રેડિંગ માળખું છે જે EU ના CBAM જેવા વૈશ્વિક કાર્બન નિયમો સામે પણ ભારતીય ઉદ્યોગોને તૈયાર કરે છે.',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ પ્ર. ૧૧ / PIB (MoP & BEE)',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_14',
+              question: 'નીચેનામાંથી કયો વિકલ્પ ભારતના "Digital Public Infrastructure (DPI / India Stack)" નું ભાગ છે જે ઇ-કોમર્સનું લોકશાહીકરણ કરે છે?',
+              options: [
+                'Dedicated Freight Corridor (DFC)',
+                'Statutory Town Registry',
+                'ONDC (Open Network for Digital Commerce) — સાથે જ UPI, Aadhaar & e-Rupee (CBDC)',
+                'T&D Loss Index',
+              ],
+              correctOptionIndex: 2,
+              explanation: 'DPI (India Stack) માં Aadhaar, UPI, DigiLocker, Account Aggregator, e-Rupee (CBDC) અને ONDC (નાના વેપારીઓ માટે ઓપન ઇ-કોમર્સ નેટવર્ક) નો સમાવેશ થાય છે.',
+              sourceVideoTitle: 'PIB / Ministry of Electronics & IT',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_15',
+              question: 'વિધાન A: ગામડાંઓમાં જ શિક્ષણ, આરોગ્ય, ઇન્ટરનેટ અને રોજગાર (RURBAN અભિગમ) વિકસાવવાથી અનિયંત્રિત શહેરીકરણ નિયંત્રિત કરી શકાય છે. વિધાન B: અર્થતંત્રમાં GDP વધવા છતાં પૂરતી નવી નોકરીઓ ન સર્જાય તે સ્થિતિને "Jobless Growth" કહેવાય છે.',
+              options: [
+                'માત્ર વિધાન A સાચું છે',
+                'માત્ર વિધાન B સાચું છે',
+                'બંને વિધાનો ખોટા છે',
+                'વિધાન A અને વિધાન B બંને સાચા છે',
+              ],
+              correctOptionIndex: 3,
+              explanation: 'SPMRM / RURBAN મિશન ગ્રામ્ય-થી-શહેર મજબૂરીનું સ્થળાંતર ઘટાડે છે (વિધાન A સાચું), અને સેવા ક્ષેત્ર-કેન્દ્રિત ઊંચા GDP દર સામે ઓછું રોજગાર સર્જન "રોજગારવિહીન વૃદ્ધિ" (Jobless Growth) કહેવાય છે (વિધાન B સાચું).',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ પ્ર. ૧૧ / NCERT / Economic Survey',
+            ),
+            McqModel(
+              id: 'sec2_mcq_econ13_16',
+              question: 'સ્થળાંતર અને આંતરમાળખા અંગે નીચેનામાંથી કયું જોડકું ખોટું (અસંગત) છે?',
+              options: [
+                'આંતરિક સ્થળાંતર — દેશની સરહદની અંદર એક સ્થળેથી બીજા સ્થળે વસવાટ',
+                'આંતરરાષ્ટ્રીય સ્થળાંતર — માત્ર ગામથી તાલુકા મથકે રોજગાર માટે જવું',
+                'ખાવડા (કચ્છ, ગુજરાત) — વિશ્વનો સૌથી મોટો હાઇબ્રિડ રિન્યૂએબલ એનર્જી પાર્ક',
+                'યુરોપિયન યુનિયન CBAM — ભારતીય સ્ટીલ અને એલ્યુમિનિયમ નિકાસ પર કાર્બન બોર્ડર ટેક્સનો પડકાર',
+              ],
+              correctOptionIndex: 1,
+              explanation: 'ગામથી તાલુકા મથકે જવું એ આંતરિક સ્થળાંતર છે; આંતરરાષ્ટ્રીય સ્થળાંતર એટલે એક દેશની સરહદ ઓળંગીને બીજા દેશમાં જવું. બાકીના ત્રણેય જોડકાં બિલકુલ સાચા છે.',
+              sourceVideoTitle: 'GCERT ધો. ૧૨ પ્ર. ૧૧ / PIB',
+            ),
+          ],
+        ),
+        TopicModel(
           id: 'sec2_top1',
           sectionId: 2,
           title: 'અર્થશાસ્ત્રના મૂળભૂત સિદ્ધાંતો: ફુગાવો, GDP, NDP, GNP, નાણાકીય નીતિ, રાજકોષીય નીતિ',
