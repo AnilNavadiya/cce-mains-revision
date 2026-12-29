@@ -72,6 +72,20 @@ All future notes, MCQs, micro-syllabus updates, and study material additions MUS
 
 ---
 
+### 📋 Pillar 4: Standard Mandatory Template for Government Schemes (Section 5 — `૩૦` ગુણ)
+
+Whenever the user provides **only the name of a Government Scheme** (Central or Gujarat State), ALWAYS research and cross-verify **100% of facts** from authentic mandated sources (**`PIB (pib.gov.in)`**, **`GAD વિકાસ વિવરણ` (latest edition)**, **Directorate of Information `ગુજરાત પાક્ષિક`**, and **official Ministry / `myScheme.gov.in` portals**), add it to the appropriate Section 5 `.md` note in `notes/schemes_notes/`, update `notes/schemes_notes/README.md`, `README.md`, and `lib/data/syllabus_data.dart` (`notes` + balanced `mcqs`, `0` literal `$`), and **strictly include all of the following mandatory structured fields** for every scheme:
+
+1. **મંજૂરી & શુભારંભ (`Approval & Launch`):** કેબિનેટ મંજૂરી તારીખ, સત્તાવાર શુભારંભ તારીખ & સ્થળ, અને યોજનાનો પ્રકાર (`Central Sector 100%` / `Centrally Sponsored` / `State Scheme`).
+2. **સમયગાળો & લક્ષ્ય (`Duration & Target`):** યોજનાનો અમલીકરણ સમયગાળો/તબક્કો (દા.ત. લંબાણ), લક્ષિત લાભાર્થીઓ, અને ભૌતિક/સંખ્યાત્મક લક્ષ્યાંક (`Targets & Milestones`).
+3. **અમલીકરણ મંત્રાલય (`Implementing Ministry / Department`):** સંબંધિત કેન્દ્રીય મંત્રાલય / ગુજરાત સરકારનો વિભાગ અને નોડલ એજન્સી.
+4. **નાણાકીય સહાય (`Financial Assistance & Outlay`):** લાભાર્થીને મળતી રકમ/સબસિડી (`DBT` / હપ્તા / ટકાવારી), કુલ બજેટ ફાળવણી (`Outlay`), અને કેન્દ્ર-રાજ્ય ભંડોળ હિસ્સો (`Funding Pattern`).
+5. **તાજેતરનો સુધારો (`Latest Update / Amendment — 2025–2026+`):** `PIB`, `GAD વિકાસ વિવરણ`, કે કેન્દ્રીય/ગુજરાત બજેટના અદ્યતન ફેરફારો, મર્યાદા વધારો, નવો તબક્કો અથવા કાયદાકીય અપડેટ.
+6. **સૂત્ર (`Official Motto / Tagline / Slogan`):** યોજનાનું સત્તાવાર સૂત્ર / ટેગલાઇન *(જો સત્તાવાર સૂત્ર અસ્તિત્વમાં ન હોય તો `સત્તાવાર રીતે કોઈ અલગ સૂત્ર જાહેર નથી` તેમ સ્પષ્ટ લખવું)*.
+7. **પરીક્ષાલક્ષી અન્ય મહત્ત્વની વિગતો (`Exam-Critical Authentic Details`):** પાત્રતા/માપદંડો, મુખ્ય ઘટકો (`Components`), પોર્ટલ/એપ/ટેકનોલોજી, અપવાદો (`Exclusions`), અને `Exam Traps` (સરખા નામ કે જૂના-નવા આંકડા વચ્ચેનો ભેદ).
+
+---
+
 ## 🚫 Prohibited Practices & Quality Safeguards:
 - **No Missed Video Content:** Do not skip or summarize away important lecture points, examples, or flowcharts presented in the video.
 - **Correction of Verbal Slips:** If a video lecture contains an accidental slip of the tongue or outdated figure, correct it in the notes while providing both the explanation and the authentic GCERT/Govt citation.
