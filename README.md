@@ -251,6 +251,16 @@
 
 ---
 
+## 🏛️ વિભાગ ૫: વિવિધ સરકારી યોજનાઓ (કેન્દ્ર & રાજ્ય — ૩૦ ગુણ, જા.ક્ર. ૩૭૮/૨૦૨૫૨૬)
+> **માસ્ટર નોટ્સ ફોલ્ડર:** [`./notes/schemes_notes/`](./notes/schemes_notes/) *(અનુક્રમણિકા: [`notes/schemes_notes/README.md`](./notes/schemes_notes/README.md))*  
+> **સત્તાવાર સ્ત્રોતો (`સૂચના ૨`):** ભારત સરકાર (`PIB` — `pib.gov.in`), ગુજરાત `GAD` (`વિકાસ વિવરણ` અદ્યતન આવૃત્તિ), અને માહિતી નિયામકશ્રી (`ગુજરાત પાક્ષિક`).
+
+1. **યોજનાઓ ૦૧ : કેન્દ્ર સરકાર — કૃષિ અને ગ્રામીણ વિકાસ યોજનાઓ (`sec5_top1`):**  
+   📖 [SCHEMES_01_CENTRAL_AGRI_RURAL_NOTES_GUJARATI.md](./notes/schemes_notes/SCHEMES_01_CENTRAL_AGRI_RURAL_NOTES_GUJARATI.md)  
+   *(PM-KISAN [24 ફેબ્રુ. 2019, ₹6,000/વર્ષ, 24મો હપ્તો 30 ઓક્ટો. 2026 બનાસકાંઠા, 2026–31 લંબાણ], PMFBY [ખરીફ 2% / રવી 1.5% / વાણિજ્યિક 5%, YES-TECH & WINDS], KCC [₹5 લાખ વ્યાજ સહાય, ₹2 લાખ જામીન-મુક્ત], PMDDKY [100 જિલ્લા — 36 યોજના કન્વર્જન્સ], VB–G RAM G Act 2025 [1 જુલાઈ 2026 થી MGNREGA ના સ્થાને — 125 દિવસ, ₹300/દિવસ બેઝ વેતન], DAY-NRLM [લખપતિ દીદી 6 Cr લક્ષ્ય, નમો ડ્રોન દીદી 80% CFA], PMKSY [PDMC], NMNF, AgriStack/Krishi-DSS, SVAMITVA [24 એપ્રિ. 2020, ડ્રોન+CORS] & PMGSY-IV [₹70,125 Cr, 62,500 km])*
+
+---
+
 ## 🗺️ વિભાગ ૭: ગુજરાતની ભૂગોળ (Gujarat Geography - ૧૦ ગુણ)
 > **માસ્ટર નોટ્સ ફોલ્ડર:** [`./notes/gujarat_geography_notes/`](./notes/gujarat_geography_notes/)  
 > **વિડિયો લેક્ચર સ્ત્રોત:** કિશન પટેલ સર (Teaching Kishan)
